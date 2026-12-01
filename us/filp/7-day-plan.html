@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Your Business Fully Online in 7 Days | Alreflections</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Roboto & Google Sans alternate (Product Sans look) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        google: {
+                            blue: '#1a73e8',
+                            hoverBlue: '#1557b0',
+                            lightBlue: '#e8f0fe',
+                            red: '#ea4335',
+                            yellow: '#fbbc04',
+                            green: '#34a853',
+                            greyBg: '#f8f9fa',
+                            border: '#dadce0',
+                            textDark: '#202124',
+                            textMuted: '#5f6368',
+                            cardBg: '#ffffff',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Google Sans', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+                        body: ['Roboto', 'sans-serif']
+                    },
+                    boxShadow: {
+                        'google': '0 1px 2px 0 rgba(60,64,67,0.3), 0 1px 3px 1px rgba(60,64,67,0.15)',
+                        'google-hover': '0 1px 3px 0 rgba(60,64,67,0.3), 0 4px 8px 3px rgba(60,64,67,0.15)',
+                        'card': '0 1px 2px 0 rgba(60,64,67,0.1), 0 2px 6px 2px rgba(60,64,67,0.05)'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: #3c4043;
+            background-color: #ffffff;
+        }
+        h1, h2, h3, h4, h5, h6, .font-google {
+            font-family: 'Google Sans', sans-serif;
+        }
+        .g-btn-primary {
+            background-color: #1a73e8;
+            color: #ffffff;
+            transition: all 0.2s ease;
+        }
+        .g-btn-primary:hover {
+            background-color: #1557b0;
+            box-shadow: 0 1px 3px 0 rgba(60,64,67,0.3), 0 4px 8px 3px rgba(60,64,67,0.15);
+        }
+        .g-btn-outline {
+            border: 1px solid #dadce0;
+            color: #1a73e8;
+            background-color: #ffffff;
+            transition: all 0.2s ease;
+        }
+        .g-btn-outline:hover {
+            background-color: #f8f9fa;
+            border-color: #d2e3fc;
+            color: #174ea6;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #ccc;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a8a8a8;
+        }
+    </style>
+</head>
+<body class="bg-white text-google-textDark antialiased selection:bg-google-lightBlue selection:text-google-blue">
+
+    <!-- NAVIGATION BAR -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-google-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Brand Logo -->
+                <div class="flex items-center space-x-3 cursor-pointer" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-lg bg-google-lightBlue text-google-blue font-bold text-xl">
+                        <span class="text-google-blue">A</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-google font-bold text-lg leading-none text-google-textDark">Alreflections</span>
+                        <span class="text-xs text-google-textMuted font-medium tracking-wide">Digital Growth Engine</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Nav Links -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#overview" class="text-google-textMuted hover:text-google-blue transition">Overview</a>
+                    <a href="#roadmap" class="text-google-textMuted hover:text-google-blue transition">7-Day Plan</a>
+                    <a href="#features" class="text-google-textMuted hover:text-google-blue transition">Deliverables</a>
+                    <a href="#pricing" class="text-google-textMuted hover:text-google-blue transition">Pricing</a>
+                    <a href="#calculator" class="text-google-textMuted hover:text-google-blue transition">ROI Estimator</a>
+                    <a href="#faq" class="text-google-textMuted hover:text-google-blue transition">FAQs</a>
+                </nav>
+
+                <!-- Action Button -->
+                <div class="hidden md:flex items-center space-x-3">
+                    <a href="#pricing" class="g-btn-primary px-5 py-2.5 rounded-full text-sm font-medium shadow-sm transition-all flex items-center gap-2">
+                        <span>Get Online Now</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-google-textMuted hover:text-google-textDark p-2 rounded-lg focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Nav -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-google-border px-4 pt-2 pb-4 space-y-2 text-sm font-medium shadow-lg">
+            <a href="#overview" class="block py-2 px-3 rounded-md hover:bg-google-greyBg text-google-textDark">Overview</a>
+            <a href="#roadmap" class="block py-2 px-3 rounded-md hover:bg-google-greyBg text-google-textDark">7-Day Plan</a>
+            <a href="#features" class="block py-2 px-3 rounded-md hover:bg-google-greyBg text-google-textDark">Deliverables</a>
+            <a href="#pricing" class="block py-2 px-3 rounded-md hover:bg-google-greyBg text-google-textDark">Pricing</a>
+            <a href="#calculator" class="block py-2 px-3 rounded-md hover:bg-google-greyBg text-google-textDark">ROI Estimator</a>
+            <a href="#faq" class="block py-2 px-3 rounded-md hover:bg-google-greyBg text-google-textDark">FAQs</a>
+            <a href="#pricing" class="block text-center g-btn-primary py-2.5 rounded-full text-sm font-medium mt-3">Get Started Today</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="overview" class="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden bg-gradient-to-b from-google-greyBg/60 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Hero Left Column -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-google-lightBlue text-google-blue px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium border border-google-blue/20">
+                        <span class="flex h-2 w-2 rounded-full bg-google-blue animate-pulse"></span>
+                        <span>Guaranteed 7-Day Turnaround Service</span>
+                    </div>
+
+                    <h1 class="font-google text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-google-textDark tracking-tight leading-tight">
+                        Get Your Business <br class="hidden sm:inline"/>
+                        <span class="text-google-blue">Fully Online</span> in Just 7 Days.
+                    </h1>
+
+                    <p class="text-base sm:text-lg md:text-xl text-google-textMuted leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Transform your local business with a high-converting website, Google Business Profile optimization, custom domain, and integrated lead generation—fast, seamless, and completely hands-free.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#pricing" class="w-full sm:w-auto text-center g-btn-primary px-8 py-3.5 rounded-full font-medium text-base shadow-sm hover:shadow-md flex items-center justify-center gap-2">
+                            <span>Claim Your 7-Day Launch</span>
+                            <i class="fa-solid fa-bolt text-yellow-300"></i>
+                        </a>
+                        <a href="#roadmap" class="w-full sm:w-auto text-center g-btn-outline px-7 py-3.5 rounded-full font-medium text-base flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-calendar-check text-google-blue"></i>
+                            <span>See The 7-Day Roadmap</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Indicators -->
+                    <div class="pt-6 border-t border-google-border/60 flex flex-wrap justify-center lg:justify-start items-center gap-6 text-xs text-google-textMuted font-medium">
+                        <div class="flex items-center gap-1.5">
+                            <i class="fa-solid fa-check-circle text-google-green text-sm"></i>
+                            <span>No Technical Skills Required</span>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <i class="fa-solid fa-check-circle text-google-green text-sm"></i>
+                            <span>Domain & Hosting Included</span>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <i class="fa-solid fa-check-circle text-google-green text-sm"></i>
+                            <span>Google Search Ready</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Right Column: Interactive Visual Graphic Mockup -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <!-- Main Window Mockup -->
+                        <div class="bg-white rounded-2xl border border-google-border shadow-google p-4 sm:p-5 relative z-10 space-y-4">
+                            <!-- Browser Header Bar -->
+                            <div class="flex items-center justify-between pb-3 border-b border-google-border">
+                                <div class="flex space-x-1.5">
+                                    <div class="w-3 h-3 rounded-full bg-google-red"></div>
+                                    <div class="w-3 h-3 rounded-full bg-google-yellow"></div>
+                                    <div class="w-3 h-3 rounded-full bg-google-green"></div>
+                                </div>
+                                <div class="bg-google-greyBg px-3 py-1 rounded-md text-xs font-mono text-google-textMuted border border-google-border flex items-center gap-1.5 w-2/3 truncate">
+                                    <i class="fa-solid fa-lock text-google-green text-[10px]"></i>
+                                    <span>https://yourbusiness.com</span>
+                                </div>
+                                <div class="text-google-textMuted text-xs"><i class="fa-solid fa-ellipsis-vertical"></i></div>
+                            </div>
+
+                            <!-- Mock Website Header -->
+                            <div class="bg-google-greyBg p-3 rounded-xl border border-dashed border-google-border flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-8 h-8 rounded-lg bg-google-blue text-white flex items-center justify-center font-bold text-xs">BIZ</div>
+                                    <div class="text-xs">
+                                        <div class="font-bold text-google-textDark">Apex Local Services</div>
+                                        <div class="text-[10px] text-google-green">Open • Verified on Google</div>
+                                    </div>
+                                </div>
+                                <span class="bg-google-green text-white text-[10px] px-2.5 py-1 rounded-full font-medium">Ready in 7 Days</span>
+                            </div>
+
+                            <!-- Google Business Card Overlay Mockup -->
+                            <div class="p-3 bg-white rounded-xl border border-google-border shadow-sm space-y-2">
+                                <div class="flex justify-between items-start">
+                                    <div>
+                                        <div class="text-xs font-bold text-google-textDark">Google Search & Maps Card</div>
+                                        <div class="flex items-center gap-1 text-[11px] text-google-yellow font-bold">
+                                            <span>5.0</span>
+                                            <div class="flex text-[10px]">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                            <span class="text-google-textMuted font-normal">(48 reviews)</span>
+                                        </div>
+                                    </div>
+                                    <span class="text-xs font-semibold text-google-blue bg-google-lightBlue px-2 py-0.5 rounded">#1 Ranking</span>
+                                </div>
+                                <div class="grid grid-cols-3 gap-2 pt-1">
+                                    <button class="bg-google-blue text-white text-[10px] py-1.5 rounded flex items-center justify-center gap-1"><i class="fa-solid fa-globe"></i> Website</button>
+                                    <button class="bg-google-greyBg text-google-textDark border border-google-border text-[10px] py-1.5 rounded flex items-center justify-center gap-1"><i class="fa-solid fa-directions text-google-blue"></i> Route</button>
+                                    <button class="bg-google-greyBg text-google-textDark border border-google-border text-[10px] py-1.5 rounded flex items-center justify-center gap-1"><i class="fa-solid fa-phone text-google-green"></i> Call</button>
+                                </div>
+                            </div>
+
+                            <!-- Live Progress Indicator -->
+                            <div class="bg-google-lightBlue/70 border border-google-blue/30 rounded-xl p-3">
+                                <div class="flex justify-between text-xs font-medium mb-1">
+                                    <span class="text-google-blue">7-Day Deployment Progress</span>
+                                    <span class="text-google-blue font-bold">100% Complete</span>
+                                </div>
+                                <div class="w-full bg-white rounded-full h-2 overflow-hidden border border-google-blue/20">
+                                    <div class="bg-google-blue h-full rounded-full w-full"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badges -->
+                        <div class="absolute -bottom-5 -left-5 bg-white p-3 rounded-xl border border-google-border shadow-google hidden sm:flex items-center gap-3 z-20">
+                            <div class="w-10 h-10 rounded-full bg-google-green/10 text-google-green flex items-center justify-center">
+                                <i class="fa-solid fa-shield-halved text-lg"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-google-textDark">100% Turnaround Guarantee</p>
+                                <p class="text-[11px] text-google-textMuted">Live on Day 7 or free support extension</p>
+                            </div>
+                        </div>
+
+                        <div class="absolute -top-4 -right-4 bg-white p-2.5 rounded-xl border border-google-border shadow-google hidden sm:flex items-center gap-2 z-20">
+                            <i class="fa-brands fa-google text-google-blue text-xl"></i>
+                            <div class="text-[11px]">
+                                <span class="font-bold block text-google-textDark">Google Local Pack</span>
+                                <span class="text-google-textMuted">SEO Setup Included</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS COUNTER BAR -->
+    <section class="border-y border-google-border bg-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="p-2">
+                    <div class="font-google text-3xl sm:text-4xl font-bold text-google-blue">7 Days</div>
+                    <div class="text-xs sm:text-sm text-google-textMuted font-medium mt-1">From Zero to Full Launch</div>
+                </div>
+                <div class="p-2">
+                    <div class="font-google text-3xl sm:text-4xl font-bold text-google-green">100%</div>
+                    <div class="text-xs sm:text-sm text-google-textMuted font-medium mt-1">Mobile & SEO Optimized</div>
+                </div>
+                <div class="p-2">
+                    <div class="font-google text-3xl sm:text-4xl font-bold text-google-red">30 Days</div>
+                    <div class="text-xs sm:text-sm text-google-textMuted font-medium mt-1">Free Post-Launch Maintenance</div>
+                </div>
+                <div class="p-2">
+                    <div class="font-google text-3xl sm:text-4xl font-bold text-google-yellow">0 Line</div>
+                    <div class="text-xs sm:text-sm text-google-textMuted font-medium mt-1">Of Code Required From You</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE 7-DAY ROADMAP SECTION (Interactive Timeline) -->
+    <section id="roadmap" class="py-16 md:py-24 bg-google-greyBg/50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+                <span class="text-google-blue font-semibold text-sm tracking-wider uppercase">Step-by-Step Blueprint</span>
+                <h2 class="font-google text-2xl sm:text-3xl md:text-4xl font-bold text-google-textDark mt-2">
+                    How We Build Your Digital Presence in 7 Days
+                </h2>
+                <p class="text-google-textMuted text-base sm:text-lg mt-3">
+                    Click through each day of our structured sprint to discover how we seamlessly transition your offline business into an online lead machine.
+                </p>
+            </div>
+
+            <!-- Day Selection Tabs (Horizontal Scroll on Mobile) -->
+            <div class="flex overflow-x-auto pb-4 mb-8 space-x-2 no-scrollbar justify-start md:justify-center border-b border-google-border">
+                <button onclick="switchDay(1)" id="day-tab-1" class="day-tab-btn flex-shrink-0 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-google-blue text-white shadow-sm">
+                    Day 1: Setup
+                </button>
+                <button onclick="switchDay(2)" id="day-tab-2" class="day-tab-btn flex-shrink-0 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-google-textMuted hover:bg-google-lightBlue border border-google-border">
+                    Day 2: Design
+                </button>
+                <button onclick="switchDay(3)" id="day-tab-3" class="day-tab-btn flex-shrink-0 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-google-textMuted hover:bg-google-lightBlue border border-google-border">
+                    Day 3: Google SEO
+                </button>
+                <button onclick="switchDay(4)" id="day-tab-4" class="day-tab-btn flex-shrink-0 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-google-textMuted hover:bg-google-lightBlue border border-google-border">
+                    Day 4: Payments
+                </button>
+                <button onclick="switchDay(5)" id="day-tab-5" class="day-tab-btn flex-shrink-0 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-google-textMuted hover:bg-google-lightBlue border border-google-border">
+                    Day 5: Social & Stats
+                </button>
+                <button onclick="switchDay(6)" id="day-tab-6" class="day-tab-btn flex-shrink-0 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-google-textMuted hover:bg-google-lightBlue border border-google-border">
+                    Day 6: Testing
+                </button>
+                <button onclick="switchDay(7)" id="day-tab-7" class="day-tab-btn flex-shrink-0 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-google-textMuted hover:bg-google-lightBlue border border-google-border">
+                    Day 7: Launch!
+                </button>
+            </div>
+
+            <!-- Day Content Display Panel -->
+            <div id="day-content-container" class="bg-white rounded-2xl border border-google-border p-6 sm:p-8 shadow-card">
+                <!-- Dynamic Content Loaded Here via JavaScript -->
+            </div>
+
+            <!-- Navigation buttons between days -->
+            <div class="flex justify-between items-center mt-6">
+                <button id="prev-day-btn" onclick="prevDay()" class="g-btn-outline px-4 py-2 rounded-full text-xs sm:text-sm font-medium flex items-center gap-2 opacity-50 cursor-not-allowed" disabled>
+                    <i class="fa-solid fa-arrow-left"></i> Previous Day
+                </button>
+                <span id="day-indicator" class="text-xs sm:text-sm text-google-textMuted font-medium">Day 1 of 7</span>
+                <button id="next-day-btn" onclick="nextDay()" class="g-btn-primary px-4 py-2 rounded-full text-xs sm:text-sm font-medium flex items-center gap-2">
+                    Next Day <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- KEY FEATURES / DELIVERABLES SECTION -->
+    <section id="features" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-google-green font-semibold text-sm tracking-wider uppercase">Complete Turnkey Package</span>
+                <h2 class="font-google text-2xl sm:text-3xl md:text-4xl font-bold text-google-textDark mt-2">
+                    Everything Included For Online Success
+                </h2>
+                <p class="text-google-textMuted text-base sm:text-lg mt-3">
+                    We don't just build a website; we craft a complete digital infrastructure designed to attract, engage, and convert local customers.
+                </p>
+            </div>
+
+            <!-- Grid of Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Card 1 -->
+                <div class="p-6 rounded-2xl border border-google-border bg-white hover:shadow-google transition-all duration-200 group">
+                    <div class="w-12 h-12 rounded-xl bg-google-lightBlue text-google-blue flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3 class="font-google text-xl font-bold text-google-textDark mb-2">Modern High-Converting Website</h3>
+                    <p class="text-google-textMuted text-sm leading-relaxed">
+                        Custom-designed 3 to 5 page website engineered to showcase your services, highlight testimonials, and turn visitors into paying clients.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="p-6 rounded-2xl border border-google-border bg-white hover:shadow-google transition-all duration-200 group">
+                    <div class="w-12 h-12 rounded-xl bg-red-50 text-google-red flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <h3 class="font-google text-xl font-bold text-google-textDark mb-2">Google Maps & GBP Optimization</h3>
+                    <p class="text-google-textMuted text-sm leading-relaxed">
+                        Claim, verify, and optimize your Google Business Profile so local customers nearby find you immediately when searching on Google Maps.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="p-6 rounded-2xl border border-google-border bg-white hover:shadow-google transition-all duration-200 group">
+                    <div class="w-12 h-12 rounded-xl bg-yellow-50 text-google-yellow flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3 class="font-google text-xl font-bold text-google-textDark mb-2">Lightning Fast & Secure SSL</h3>
+                    <p class="text-google-textMuted text-sm leading-relaxed">
+                        Built with lightweight clean code, guaranteed 99.9% uptime, free HTTPS SSL certificate, and blazing fast page load times.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="p-6 rounded-2xl border border-google-border bg-white hover:shadow-google transition-all duration-200 group">
+                    <div class="w-12 h-12 rounded-xl bg-green-50 text-google-green flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                    </div>
+                    <h3 class="font-google text-xl font-bold text-google-textDark mb-2">Lead Capture & Instant Alerts</h3>
+                    <p class="text-google-textMuted text-sm leading-relaxed">
+                        Integrated contact forms, quote request modals, and direct WhatsApp / SMS booking buttons so leads go straight to your phone.
+                    </p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="p-6 rounded-2xl border border-google-border bg-white hover:shadow-google transition-all duration-200 group">
+                    <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <h3 class="font-google text-xl font-bold text-google-textDark mb-2">Mobile-First Responsiveness</h3>
+                    <p class="text-google-textMuted text-sm leading-relaxed">
+                        Over 70% of local searches happen on mobile devices. Your website will render flawlessly on smartphones, tablets, and desktops.
+                    </p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="p-6 rounded-2xl border border-google-border bg-white hover:shadow-google transition-all duration-200 group">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h3 class="font-google text-xl font-bold text-google-textDark mb-2">30-Day VIP Handholding & Support</h3>
+                    <p class="text-google-textMuted text-sm leading-relaxed">
+                        We don't leave you after launch. Enjoy 30 days of full technical assistance, minor copy updates, and video training for your team.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE ROI CALCULATOR WIDGET -->
+    <section id="calculator" class="py-16 md:py-24 bg-google-greyBg border-y border-google-border">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-google-blue font-semibold text-sm tracking-wider uppercase">Interactive ROI Estimator</span>
+                <h2 class="font-google text-2xl sm:text-3xl md:text-4xl font-bold text-google-textDark mt-2">
+                    Estimate Your Growth Potential
+                </h2>
+                <p class="text-google-textMuted text-sm sm:text-base mt-2">
+                    Adjust the sliders below to see how having a fully optimized 7-day online setup impacts your monthly revenue.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-3xl border border-google-border p-6 sm:p-10 shadow-google grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                
+                <!-- Controls Column -->
+                <div class="lg:col-span-7 space-y-6">
+                    
+                    <!-- Slider 1 -->
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <label class="text-sm font-bold text-google-textDark">Average Customer Value ($)</label>
+                            <span id="val-customer-value" class="text-base font-bold text-google-blue bg-google-lightBlue px-3 py-1 rounded-full">$250</span>
+                        </div>
+                        <input type="range" id="input-customer-value" min="20" max="2000" step="10" value="250" class="w-full h-2 bg-google-greyBg rounded-lg appearance-none cursor-pointer accent-google-blue">
+                        <div class="flex justify-between text-[11px] text-google-textMuted mt-1">
+                            <span>$20</span>
+                            <span>$1,000</span>
+                            <span>$2,000+</span>
+                        </div>
+                    </div>
+
+                    <!-- Slider 2 -->
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <label class="text-sm font-bold text-google-textDark">Estimated Monthly Website Visitors</label>
+                            <span id="val-monthly-visitors" class="text-base font-bold text-google-blue bg-google-lightBlue px-3 py-1 rounded-full">500</span>
+                        </div>
+                        <input type="range" id="input-monthly-visitors" min="100" max="5000" step="50" value="500" class="w-full h-2 bg-google-greyBg rounded-lg appearance-none cursor-pointer accent-google-blue">
+                        <div class="flex justify-between text-[11px] text-google-textMuted mt-1">
+                            <span>100</span>
+                            <span>2,500</span>
+                            <span>5,000+</span>
+                        </div>
+                    </div>
+
+                    <!-- Slider 3 -->
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <label class="text-sm font-bold text-google-textDark">Estimated Conversion Rate (%)</label>
+                            <span id="val-conversion-rate" class="text-base font-bold text-google-blue bg-google-lightBlue px-3 py-1 rounded-full">4%</span>
+                        </div>
+                        <input type="range" id="input-conversion-rate" min="1" max="15" step="0.5" value="4" class="w-full h-2 bg-google-greyBg rounded-lg appearance-none cursor-pointer accent-google-blue">
+                        <div class="flex justify-between text-[11px] text-google-textMuted mt-1">
+                            <span>1% (Average)</span>
+                            <span>4% (Optimized)</span>
+                            <span>15% (High Intent)</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Result Display Column -->
+                <div class="lg:col-span-5 bg-gradient-to-br from-google-lightBlue to-blue-50 rounded-2xl p-6 border border-google-blue/20 text-center space-y-6">
+                    <div>
+                        <span class="text-xs font-semibold text-google-blue uppercase tracking-wider">Estimated Monthly New Leads</span>
+                        <div id="res-monthly-leads" class="font-google text-4xl sm:text-5xl font-bold text-google-textDark mt-1">20</div>
+                        <span class="text-xs text-google-textMuted">Inquiries & bookings per month</span>
+                    </div>
+
+                    <div class="border-t border-google-blue/20 pt-4">
+                        <span class="text-xs font-semibold text-google-green uppercase tracking-wider">Estimated Additional Monthly Revenue</span>
+                        <div id="res-monthly-revenue" class="font-google text-4xl sm:text-5xl font-bold text-google-green mt-1">$5,000</div>
+                        <span class="text-xs text-google-textMuted">Based on input conversion metrics</span>
+                    </div>
+
+                    <a href="#pricing" class="block w-full g-btn-primary py-3 rounded-full font-medium text-sm text-center shadow-sm">
+                        Unlock This Revenue in 7 Days
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING / PACKAGE SECTION -->
+    <section id="pricing" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-google-blue font-semibold text-sm tracking-wider uppercase">Transparent Pricing</span>
+                <h2 class="font-google text-2xl sm:text-3xl md:text-4xl font-bold text-google-textDark mt-2">
+                    7-Day All-In-One Accelerator Package
+                </h2>
+                <p class="text-google-textMuted text-base sm:text-lg mt-3">
+                    No hidden setup fees, no complicated monthly contracts. A clear, flat-rate package designed specifically for growing local businesses.
+                </p>
+            </div>
+
+            <!-- Single Featured Pricing Card -->
+            <div class="max-w-3xl mx-auto bg-white rounded-3xl border-2 border-google-blue shadow-google p-8 sm:p-12 relative overflow-hidden">
+                <!-- Top Badge -->
+                <div class="absolute top-0 right-0 bg-google-blue text-white text-xs font-bold px-6 py-2 rounded-bl-2xl uppercase tracking-wider">
+                    Most Popular Choice
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                    <!-- Left: Price details -->
+                    <div class="md:col-span-5 text-center md:text-left space-y-4">
+                        <span class="text-sm font-bold text-google-blue bg-google-lightBlue px-3 py-1 rounded-full inline-block">Complete Turnkey Package</span>
+                        <h3 class="font-google text-2xl font-bold text-google-textDark">7-Day Full Online Launch</h3>
+                        <div class="flex items-baseline justify-center md:justify-start gap-1">
+                            <span class="font-google text-4xl sm:text-5xl font-bold text-google-textDark">$499</span>
+                            <span class="text-google-textMuted font-medium">one-time</span>
+                        </div>
+                        <p class="text-xs text-google-textMuted">
+                            *Includes 1 year free domain (.com) + 1 year fast web hosting setup.
+                        </p>
+                        <a href="#contact" class="block text-center g-btn-primary py-3.5 px-6 rounded-full font-bold text-sm shadow-md">
+                            Reserve Your 7-Day Slot
+                        </a>
+                        <div class="text-[11px] text-google-textMuted text-center flex items-center justify-center gap-1">
+                            <i class="fa-solid fa-lock text-google-green"></i> 100% Satisfaction Guarantee
+                        </div>
+                    </div>
+
+                    <!-- Right: Deliverable Checklist -->
+                    <div class="md:col-span-7 border-t md:border-t-0 md:border-l border-google-border pt-6 md:pt-0 md:pl-8">
+                        <h4 class="font-google text-sm font-bold text-google-textDark uppercase tracking-wider mb-4">What's Included in Your 7 Days:</h4>
+                        <ul class="space-y-3 text-xs sm:text-sm text-google-textDark">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-google-green text-base shrink-0 mt-0.5"></i>
+                                <span><strong>3-5 Page Custom Responsive Website</strong> (Home, About, Services, Contact, Gallery)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-google-green text-base shrink-0 mt-0.5"></i>
+                                <span><strong>Custom Domain Setup & HTTPS SSL</strong> Certificate included</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-google-green text-base shrink-0 mt-0.5"></i>
+                                <span><strong>Google Business Profile & Maps Listing</strong> creation & optimization</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-google-green text-base shrink-0 mt-0.5"></i>
+                                <span><strong>Lead Capture & Contact Forms</strong> synced with your email & phone</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-google-green text-base shrink-0 mt-0.5"></i>
+                                <span><strong>Basic Local SEO Setup</strong> (Meta tags, keywords, schema markup)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-google-green text-base shrink-0 mt-0.5"></i>
+                                <span><strong>30 Days Post-Launch Support</strong> + Handover video guides</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ SECTION (Accordion) -->
+    <section id="faq" class="py-16 md:py-24 bg-google-greyBg/50 border-t border-google-border">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-google-blue font-semibold text-sm tracking-wider uppercase">Got Questions?</span>
+                <h2 class="font-google text-2xl sm:text-3xl font-bold text-google-textDark mt-2">
+                    Frequently Asked Questions
+                </h2>
+                <p class="text-google-textMuted text-sm sm:text-base mt-2">
+                    Everything you need to know about getting your business online in 7 days.
+                </p>
+            </div>
+
+            <!-- Accordion Items -->
+            <div class="space-y-4">
+                
+                <!-- FAQ 1 -->
+                <div class="bg-white rounded-2xl border border-google-border overflow-hidden">
+                    <button onclick="toggleFaq(1)" class="w-full p-5 text-left font-google font-bold text-google-textDark flex justify-between items-center hover:bg-google-greyBg/50 transition">
+                        <span>What do I need to prepare before we start?</span>
+                        <i id="faq-icon-1" class="fa-solid fa-chevron-down text-google-textMuted text-sm transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-answer-1" class="hidden px-5 pb-5 text-sm text-google-textMuted leading-relaxed border-t border-google-border/40 pt-3">
+                        Very little! All we need is your business name, contact phone/email, photos (if available), and a brief list of services you offer. If you don't have professional text or images, our team will assist in generating polished content for you.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-white rounded-2xl border border-google-border overflow-hidden">
+                    <button onclick="toggleFaq(2)" class="w-full p-5 text-left font-google font-bold text-google-textDark flex justify-between items-center hover:bg-google-greyBg/50 transition">
+                        <span>Is the 7-day timeline guaranteed?</span>
+                        <i id="faq-icon-2" class="fa-solid fa-chevron-down text-google-textMuted text-sm transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-answer-2" class="hidden px-5 pb-5 text-sm text-google-textMuted leading-relaxed border-t border-google-border/40 pt-3">
+                        Yes! As long as you provide basic business details on Day 1 during our initial kickoff questionnaire, we guarantee your site and profile will be live on Day 7.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-white rounded-2xl border border-google-border overflow-hidden">
+                    <button onclick="toggleFaq(3)" class="w-full p-5 text-left font-google font-bold text-google-textDark flex justify-between items-center hover:bg-google-greyBg/50 transition">
+                        <span>Do I own my domain and website files?</span>
+                        <i id="faq-icon-3" class="fa-solid fa-chevron-down text-google-textMuted text-sm transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-answer-3" class="hidden px-5 pb-5 text-sm text-google-textMuted leading-relaxed border-t border-google-border/40 pt-3">
+                        100% yes. You hold full ownership of your domain name, website code, and Google Business Profile. We transfer all administrative rights to you upon launch.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-white rounded-2xl border border-google-border overflow-hidden">
+                    <button onclick="toggleFaq(4)" class="w-full p-5 text-left font-google font-bold text-google-textDark flex justify-between items-center hover:bg-google-greyBg/50 transition">
+                        <span>What happens after the initial 30 days of free support?</span>
+                        <i id="faq-icon-4" class="fa-solid fa-chevron-down text-google-textMuted text-sm transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-answer-4" class="hidden px-5 pb-5 text-sm text-google-textMuted leading-relaxed border-t border-google-border/40 pt-3">
+                        After 30 days, you can easily manage simple edits yourself using our easy editor, or opt for our affordable maintenance plan ($29/month) for ongoing updates, backups, and security checks.
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="bg-white rounded-2xl border border-google-border overflow-hidden">
+                    <button onclick="toggleFaq(5)" class="w-full p-5 text-left font-google font-bold text-google-textDark flex justify-between items-center hover:bg-google-greyBg/50 transition">
+                        <span>Will my business rank on Google Search?</span>
+                        <i id="faq-icon-5" class="fa-solid fa-chevron-down text-google-textMuted text-sm transition-transform duration-200"></i>
+                    </button>
+                    <div id="faq-answer-5" class="hidden px-5 pb-5 text-sm text-google-textMuted leading-relaxed border-t border-google-border/40 pt-3">
+                        Yes. We build all sites with strict Google Search SEO guidelines, clean structure, fast loading times, and verified Google Business Profile links, giving you an immediate head start in local search rankings.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT / GET STARTED FORM -->
+    <section id="contact" class="py-16 md:py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-google-lightBlue/60 via-white to-blue-50/40 rounded-3xl border border-google-border p-6 sm:p-12 shadow-google">
+                
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <div class="w-12 h-12 rounded-full bg-google-blue text-white flex items-center justify-center mx-auto mb-4 text-xl shadow-md">
+                        <i class="fa-solid fa-rocket"></i>
+                    </div>
+                    <h2 class="font-google text-2xl sm:text-3xl font-bold text-google-textDark">Ready To Launch In 7 Days?</h2>
+                    <p class="text-google-textMuted text-sm sm:text-base mt-2">
+                        Fill out the brief form below and our team will get in touch within 2 hours to start Day 1.
+                    </p>
+                </div>
+
+                <!-- Form -->
+                <!-- <form id="launch-form" onsubmit="handleFormSubmit(event)" class="space-y-4 max-w-xl mx-auto"> -->
+                <form id="launch-form" class="space-y-4 max-w-xl mx-auto" action="https://formworker.alreflections.net/plugin/ZXlKMWMyVnlJam9pTVNKOQ==" method="get">
+					<input name="next" value="https://www.alreflections.net/p/thank-you-for-reaching-out.html" hidden />
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-google-textDark mb-1">Your Full Name *</label>
+                            <input type="text" required placeholder="John Doe" class="w-full px-4 py-3 rounded-xl border border-google-border focus:ring-2 focus:ring-google-blue focus:outline-none text-sm bg-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-google-textDark mb-1">Business Name *</label>
+                            <input type="text" required placeholder="Apex Plumbing Co." class="w-full px-4 py-3 rounded-xl border border-google-border focus:ring-2 focus:ring-google-blue focus:outline-none text-sm bg-white">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-google-textDark mb-1">Email Address *</label>
+                            <input type="email" required placeholder="john@example.com" class="w-full px-4 py-3 rounded-xl border border-google-border focus:ring-2 focus:ring-google-blue focus:outline-none text-sm bg-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-google-textDark mb-1">Phone Number *</label>
+                            <input type="tel" required placeholder="(555) 000-0000" class="w-full px-4 py-3 rounded-xl border border-google-border focus:ring-2 focus:ring-google-blue focus:outline-none text-sm bg-white">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-google-textDark mb-1">Do you currently have a domain or website?</label>
+                        <select class="w-full px-4 py-3 rounded-xl border border-google-border focus:ring-2 focus:ring-google-blue focus:outline-none text-sm bg-white text-google-textDark">
+                            <option value="no">No, I need a new domain setup</option>
+                            <option value="domain-only">I have a domain name registered</option>
+                            <option value="outdated-site">I have an old website that needs revamp</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-google-textDark mb-1">Briefly describe your business or goals</label>
+                        <textarea rows="3" placeholder="We provide local residential HVAC services..." class="w-full px-4 py-3 rounded-xl border border-google-border focus:ring-2 focus:ring-google-blue focus:outline-none text-sm bg-white"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full g-btn-primary py-4 rounded-full font-bold text-base shadow-md flex items-center justify-center gap-2">
+                        <span>Start My 7-Day Sprint Now</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                    <p class="text-[11px] text-google-textMuted text-center">
+                        By clicking start, you agree to receive a free consultation phone call or email response.
+                    </p>
+                </form>
+
+                <!-- Success Alert Box (Hidden initially) -->
+                <div id="form-success-message" class="hidden max-w-xl mx-auto bg-google-green/10 border border-google-green text-google-textDark p-6 rounded-2xl text-center space-y-2 mt-4">
+                    <i class="fa-solid fa-circle-check text-google-green text-3xl"></i>
+                    <h3 class="font-google font-bold text-lg text-google-textDark">Application Received!</h3>
+                    <p class="text-sm text-google-textMuted">
+                        Thank you! One of our launch managers will contact you within 2 hours to confirm your Day 1 onboarding.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-google-border bg-white text-google-textMuted text-xs py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <!-- Footer Brand -->
+                <div class="flex items-center space-x-3">
+                    <div class="flex items-center justify-center w-8 h-8 rounded-lg bg-google-lightBlue text-google-blue font-bold text-base">
+                        <span>A</span>
+                    </div>
+                    <span class="font-google font-bold text-base text-google-textDark">Alreflections</span>
+                </div>
+
+                <!-- Footer Navigation -->
+                <div class="flex flex-wrap justify-center gap-6 text-sm">
+                    <a href="#overview" class="hover:text-google-blue transition">Overview</a>
+                    <a href="#roadmap" class="hover:text-google-blue transition">7-Day Plan</a>
+                    <a href="#pricing" class="hover:text-google-blue transition">Pricing</a>
+                    <a href="#calculator" class="hover:text-google-blue transition">ROI Estimator</a>
+                    <a href="#faq" class="hover:text-google-blue transition">FAQs</a>
+                </div>
+
+                <!-- Social Links -->
+                <div class="flex space-x-4 text-base">
+                    <a href="https://www.facebook.com/Alreflections" class="hover:text-google-blue transition"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://instagram.com/mihigoanaja" class="hover:text-google-blue transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://linkedin.com/company/alreflections" class="hover:text-google-blue transition"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://www.youtube.com/@alreflections" class="hover:text-google-blue transition"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://wa.me/+250795849623" class="hover:text-google-blue transition"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://pin.it/7291vrJzo" class="hover:text-google-blue transition"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="https://www.alreflections.net/feeds/posts/default?alt=rss" class="hover:text-google-blue transition"><i class="fas fa-rss"></i></a>
+                </div>
+            </div>
+
+            <div class="border-t border-google-border/60 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
+                <p>© 2026 Alreflections. All rights reserved.</p>
+                <div class="flex space-x-4">
+                    <a href="https://www.alreflections.net/p/privacy-policy.html" class="hover:underline">Privacy Policy</a>
+                    <!-- <a href="#" class="hover:underline">Terms of Service</a> -->
+                    <!-- <a href="#" class="hover:underline">Guarantee Policy</a> -->
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT LOGIC -->
+    <script>
+        // 7-DAY ROADMAP DATA
+        const roadmapData = {
+            1: {
+                title: "Day 1: Brand Discovery & Custom Domain Setup",
+                icon: "fa-compass",
+                color: "google-blue",
+                tasks: [
+                    "15-minute onboarding questionnaire to collect logo, business details, and service list.",
+                    "Domain availability check and registration (e.g., www.yourbusiness.com).",
+                    "DNS, professional business email forwarding, and HTTPS SSL security lock setup."
+                ],
+                deliverable: "Custom Domain Registered & Project Workspace Active"
+            },
+            2: {
+                title: "Day 2: Custom Website Design & Copywriting",
+                icon: "fa-pen-ruler",
+                color: "google-red",
+                tasks: [
+                    "Design responsive homepage, service pages, and clear call-to-action sections.",
+                    "Write compelling, high-converting customer-focused headline and service copy.",
+                    "Integrate brand color palette, fonts, and high-resolution service imagery."
+                ],
+                deliverable: "Complete Website Design Draft Ready for Preview"
+            },
+            3: {
+                title: "Day 3: Google Business Profile & Local SEO",
+                icon: "fa-map-location-dot",
+                color: "google-yellow",
+                tasks: [
+                    "Create or optimize your official Google Business Profile (GBP).",
+                    "Configure local business category, opening hours, phone number, and service radius.",
+                    "Embed Schema markup and meta titles so Google indexes your business locally."
+                ],
+                deliverable: "Google Maps Listing Active & Local SEO Configured"
+            },
+            4: {
+                title: "Day 4: Payments, Lead Forms & Booking Integration",
+                icon: "fa-credit-card",
+                color: "google-green",
+                tasks: [
+                    "Integrate interactive contact forms and click-to-call / click-to-WhatsApp buttons.",
+                    "Connect online payment gateways (Stripe / PayPal) for deposits or booking fees if needed.",
+                    "Set up automated email notifications when a customer requests a quote."
+                ],
+                deliverable: "Functional Lead Capture & Payment Gateway Live"
+            },
+            5: {
+                title: "Day 5: Social Sync & Google Analytics Dashboard",
+                icon: "fa-chart-line",
+                color: "purple-600",
+                tasks: [
+                    "Connect your existing Facebook, Instagram, and LinkedIn profile links.",
+                    "Install Google Analytics 4 (GA4) and Search Console for tracking site visitors.",
+                    "Configure basic automated review request templates for post-job follow-up."
+                ],
+                deliverable: "Social Icons Synced & Live Visitor Analytics Installed"
+            },
+            6: {
+                title: "Day 6: Speed Optimization, Security & Mobile Testing",
+                icon: "fa-mobile-screen",
+                color: "indigo-600",
+                tasks: [
+                    "Cross-device mobile, tablet, and desktop responsiveness testing.",
+                    "Image compression and page load speed optimization (Target < 1.5s load time).",
+                    "Final link checking, form submission tests, and spam protection setup."
+                ],
+                deliverable: "Fast-Loading, Tested & Mobile-Optimized Site"
+            },
+            7: {
+                title: "Day 7: Official Launch & Handover Training",
+                icon: "fa-rocket",
+                color: "google-blue",
+                tasks: [
+                    "Final client sign-off and domain connection to live server.",
+                    "Official Google Search index request submission.",
+                    "Video walkthrough training session on how to manage inquiries and update site content."
+                ],
+                deliverable: "🎉 Your Business is 100% Fully Online & Generating Leads!"
+            }
+        };
+
+        let currentDay = 1;
+
+        function renderDayContent(day) {
+            const data = roadmapData[day];
+            const container = document.getElementById('day-content-container');
+            
+            container.innerHTML = `
+                <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 pb-6 border-b border-google-border">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-google-lightBlue text-google-blue flex items-center justify-center text-xl font-bold shadow-sm">
+                            <i class="fa-solid ${data.icon}"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-google-blue">Phase ${day} of 7</span>
+                            <h3 class="font-google text-xl sm:text-2xl font-bold text-google-textDark">${data.title}</h3>
+                        </div>
+                    </div>
+                    <span class="bg-google-greyBg border border-google-border px-3 py-1.5 rounded-full text-xs font-medium text-google-textMuted flex items-center gap-1.5">
+                        <i class="fa-solid fa-clock text-google-blue"></i> Day ${day} Milestone
+                    </span>
+                </div>
+
+                <div class="py-6 space-y-4">
+                    <h4 class="font-google text-sm font-bold text-google-textDark uppercase tracking-wider">Key Execution Action Items:</h4>
+                    <div class="grid grid-cols-1 gap-3">
+                        ${data.tasks.map(task => `
+                            <div class="flex items-start gap-3 bg-google-greyBg/50 p-3.5 rounded-xl border border-google-border/60">
+                                <i class="fa-solid fa-check-circle text-google-green text-base shrink-0 mt-0.5"></i>
+                                <span class="text-xs sm:text-sm text-google-textDark font-medium">${task}</span>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+
+                <div class="pt-4 border-t border-google-border/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-google-lightBlue/40 p-4 rounded-xl border border-google-blue/20">
+                    <span class="text-xs font-bold text-google-textDark uppercase tracking-wide">End of Day 7-Day Deliverable:</span>
+                    <span class="text-xs sm:text-sm font-bold text-google-blue flex items-center gap-1.5">
+                        <i class="fa-solid fa-trophy text-google-yellow"></i> ${data.deliverable}
+                    </span>
+                </div>
+            `;
+
+            // Update Tabs styling
+            document.querySelectorAll('.day-tab-btn').forEach((btn, idx) => {
+                const dayNum = idx + 1;
+                if(dayNum === day) {
+                    btn.className = "day-tab-btn flex-shrink-0 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-google-blue text-white shadow-sm";
+                } else {
+                    btn.className = "day-tab-btn flex-shrink-0 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-google-textMuted hover:bg-google-lightBlue border border-google-border";
+                }
+            });
+
+            // Update Navigation state
+            document.getElementById('day-indicator').innerText = `Day ${day} of 7`;
+            
+            const prevBtn = document.getElementById('prev-day-btn');
+            const nextBtn = document.getElementById('next-day-btn');
+
+            if(day === 1) {
+                prevBtn.disabled = true;
+                prevBtn.classList.add('opacity-50', 'cursor-not-allowed');
+            } else {
+                prevBtn.disabled = false;
+                prevBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+            }
+
+            if(day === 7) {
+                nextBtn.disabled = true;
+                nextBtn.classList.add('opacity-50', 'cursor-not-allowed');
+            } else {
+                nextBtn.disabled = false;
+                nextBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+            }
+        }
+
+        function switchDay(day) {
+            currentDay = day;
+            renderDayContent(currentDay);
+        }
+
+        function prevDay() {
+            if(currentDay > 1) {
+                currentDay--;
+                renderDayContent(currentDay);
+            }
+        }
+
+        function nextDay() {
+            if(currentDay < 7) {
+                currentDay++;
+                renderDayContent(currentDay);
+            }
+        }
+
+        // ROI CALCULATOR LOGIC
+        function calculateROI() {
+            const valCustomer = parseFloat(document.getElementById('input-customer-value').value);
+            const valVisitors = parseFloat(document.getElementById('input-monthly-visitors').value);
+            const valConversion = parseFloat(document.getElementById('input-conversion-rate').value);
+
+            // Display labels
+            document.getElementById('val-customer-value').innerText = `$${valCustomer.toLocaleString()}`;
+            document.getElementById('val-monthly-visitors').innerText = valVisitors.toLocaleString();
+            document.getElementById('val-conversion-rate').innerText = `${valConversion}%`;
+
+            // Calculations
+            const monthlyLeads = Math.round(valVisitors * (valConversion / 100));
+            const estimatedRevenue = monthlyLeads * valCustomer;
+
+            document.getElementById('res-monthly-leads').innerText = monthlyLeads.toLocaleString();
+            document.getElementById('res-monthly-revenue').innerText = `$${estimatedRevenue.toLocaleString()}`;
+        }
+
+        // Add event listeners to sliders
+        document.getElementById('input-customer-value').addEventListener('input', calculateROI);
+        document.getElementById('input-monthly-visitors').addEventListener('input', calculateROI);
+        document.getElementById('input-conversion-rate').addEventListener('input', calculateROI);
+
+        // FAQ ACCORDION LOGIC
+        function toggleFaq(id) {
+            const answer = document.getElementById(`faq-answer-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+            
+            if(answer.classList.contains('hidden')) {
+                answer.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            } else {
+                answer.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+            }
+        }
+
+        // FORM SUBMISSION HANDLER
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            document.getElementById('launch-form').classList.add('hidden');
+            document.getElementById('form-success-message').classList.remove('hidden');
+        }
+
+        // MOBILE MENU TOGGLE
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Initialize defaults on load
+        window.onload = function() {
+            renderDayContent(1);
+            calculateROI();
+        };
+    </script>
+</body>
+</html>
