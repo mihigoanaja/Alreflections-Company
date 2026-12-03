@@ -1,140 +1,596 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Axisjobs</title>
-  <style>
-    .job-body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-      background: #fff;
-      color: #000;
-      margin: 0;
-      padding: 20px;
-    }
-    .h1 {
-      font-size: 1.8rem;
-      margin-bottom: 10px;
-    }
-    .subtitle {
-      color: #678;
-      margin-bottom: 20px;
-    }
-    .jobs {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 16px;
-    }
-    .job {
-      border-radius: 8px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      box-shadow: inset 0 0 5px #0505;
-    }
-    .job h2 {
-      font-size: 1.1rem;
-      margin: 0 0 8px 0;
-    }
-    .company {
-      color: #070;
-      font-weight: 600;
-      margin-bottom: 6px;
-    }
-    .meta {
-      font-size: 0.85rem;
-      color: #555;
-      margin-bottom: 12px;
-    }
-    .apply {
-      text-decoration: none;
-      background: #393;
-      color: #fff;
-      padding: 10px 14px;
-      border-radius: 8px;
-      font-weight: 600;
-      text-align: center;
-    }
-    .apply:hover {
-      opacity: 0.9;
-    }
-    .loading {
-      color: #38bdf8;
-      font-style: italic;
-    }
-    footer {
-      margin-top: 30px;
-      font-size: 0.85rem;
-      color: #64748b;
-    }
-  </style>
-</head>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="theme-color" content="#ffffff">
+		<meta name="description" content="Discover remote career opportunities with Axisjobs, powered by Alreflections.">
+		<title>Axisjobs | Alreflections</title>
+		<style>
+			:root {
+				--gold: #b88b01;
+				--gold-dark: #947000;
+				--gold-soft: #fbf6e8;
+				--ink: #171717;
+				--muted: #6b7280;
+				--line: #e9e6dc;
+				--surface: #ffffff;
+				--surface-soft: #faf9f6;
+				--shadow: 0 12px 35px rgba(30, 25, 10, .06);
+				--radius: 16px;
+			}
+			* { box-sizing: border-box; }
+			html { scroll-behavior: smooth; }
+			body {
+				margin: 0;
+				background: var(--surface-soft);
+				color: var(--ink);
+				font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+				-webkit-font-smoothing: antialiased;
+			}
+			a { color: inherit; }
+			.site-shell {
+				width: min(1160px, calc(100% - 40px));
+				margin: 0 auto;
+			}
+			.topbar {
+				background: #fff;
+				border-bottom: 1px solid var(--line);
+			}
+			.topbar-inner {
+				min-height: 76px;
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				gap: 20px;
+			}
+			.brand {
+				display: inline-flex;
+				align-items: center;
+				gap: 12px;
+				text-decoration: none;
+			}
+			.brand-mark {
+				display: grid;
+				place-items: center;
+				width: 38px;
+				height: 38px;
+				border-radius: 12px;
+				color: #fff;
+				background: var(--gold);
+				font-size: 19px;
+			}
+			.brand-name {
+				display: block;
+				font-size: 18px;
+				line-height: 1.1;
+				font-weight: 800;
+				letter-spacing: -.5px;
+				color: var(--gold);
+			}
+			.brand-byline {
+				display: block;
+				margin-top: 4px;
+				color: var(--muted);
+				font-size: 10px;
+				font-weight: 700;
+				letter-spacing: 1.5px;
+				text-transform: uppercase;
+			}
+			.topbar-note {
+				color: var(--muted);
+				font-size: 13px;
+			}
+			.topbar-note strong { color: var(--gold-dark); }
+			.hero {
+				padding: 66px 0 42px;
+				background:
+						radial-gradient(circle at 88% 12%, rgba(184,139,1,.10), transparent 25%),
+						linear-gradient(135deg, #fff 0%, #fcfaf4 100%);
+				border-bottom: 1px solid var(--line);
+			}
+			.eyebrow {
+				display: inline-flex;
+				align-items: center;
+				gap: 9px;
+				margin-bottom: 17px;
+				color: var(--gold-dark);
+				font-size: 11px;
+				font-weight: 800;
+				letter-spacing: 1.8px;
+				text-transform: uppercase;
+			}
+
+			.eyebrow::before {
+				content: "";
+				width: 25px;
+				height: 2px;
+				background: var(--gold);
+			}
+
+			.hero h1 {
+				max-width: 760px;
+				margin: 0;
+				font-size: clamp(36px, 6vw, 62px);
+				line-height: 1.04;
+				letter-spacing: -2.8px;
+				font-weight: 800;
+			}
+
+			.hero h1 span { color: var(--gold); }
+
+			.hero-copy {
+				max-width: 650px;
+				margin: 19px 0 0;
+				color: #626262;
+				font-size: 16px;
+				line-height: 1.75;
+			}
+
+			.main-content { padding: 36px 0 54px; }
+
+			.search-panel {
+				display: flex;
+				align-items: center;
+				gap: 14px;
+				padding: 14px;
+				background: #fff;
+				border: 1px solid var(--line);
+				border-radius: var(--radius);
+				box-shadow: var(--shadow);
+			}
+
+			.search-wrap {
+				position: relative;
+				flex: 1;
+				min-width: 0;
+			}
+
+			.search-icon {
+				position: absolute;
+				left: 16px;
+				top: 50%;
+				transform: translateY(-50%);
+				color: #8b8b8b;
+				font-size: 18px;
+				pointer-events: none;
+			}
+
+			#search {
+				width: 100%;
+				min-height: 52px;
+				padding: 0 16px 0 46px;
+				border: 1px solid #e5e1d6;
+				border-radius: 11px;
+				outline: none;
+				background: #fff;
+				color: var(--ink);
+				font: inherit;
+				font-size: 14px;
+				transition: border-color .2s, box-shadow .2s;
+			}
+
+			#search:focus {
+				border-color: var(--gold);
+				box-shadow: 0 0 0 3px rgba(184,139,1,.12);
+			}
+
+			#search::placeholder { color: #999; }
+
+			.search-hint {
+				padding: 0 8px;
+				color: var(--muted);
+				font-size: 12px;
+				white-space: nowrap;
+			}
+
+			.results-heading {
+				display: flex;
+				align-items: end;
+				justify-content: space-between;
+				gap: 16px;
+				margin: 35px 0 18px;
+			}
+
+			.results-heading h2 {
+				margin: 0;
+				font-size: 21px;
+				letter-spacing: -.5px;
+			}
+
+			#result-count {
+				color: var(--muted);
+				font-size: 13px;
+			}
+
+			.jobs {
+				display: grid;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 16px;
+			}
+
+			.job {
+				min-width: 0;
+				display: flex;
+				flex-direction: column;
+				justify-content: space-between;
+				gap: 24px;
+				padding: 22px;
+				background: var(--surface);
+				border: 1px solid var(--line);
+				border-radius: var(--radius);
+				box-shadow: 0 5px 18px rgba(30,25,10,.025);
+				transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+			}
+
+			.job:hover {
+				transform: translateY(-3px);
+				border-color: rgba(184,139,1,.55);
+				box-shadow: var(--shadow);
+			}
+
+			.job-topline {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				gap: 10px;
+				margin-bottom: 17px;
+			}
+
+			.job-label {
+				display: inline-flex;
+				align-items: center;
+				padding: 6px 9px;
+				border-radius: 6px;
+				background: var(--gold-soft);
+				color: var(--gold-dark);
+				font-size: 10px;
+				font-weight: 800;
+				letter-spacing: .8px;
+				text-transform: uppercase;
+			}
+
+			.job-type {
+				color: var(--muted);
+				font-size: 11px;
+				text-align: right;
+			}
+
+			.company {
+				margin-bottom: 8px;
+				color: var(--gold-dark);
+				font-size: 13px;
+				font-weight: 750;
+			}
+
+			.job h3 {
+				margin: 0 0 13px;
+				font-size: 18px;
+				line-height: 1.35;
+				letter-spacing: -.35px;
+				overflow-wrap: anywhere;
+			}
+
+			.meta {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 7px;
+				color: var(--muted);
+				font-size: 12px;
+				line-height: 1.5;
+			}
+
+			.meta span {
+				padding: 5px 8px;
+				background: #f7f7f5;
+				border-radius: 6px;
+			}
+
+			.job-bottom {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				gap: 12px;
+				padding-top: 15px;
+				border-top: 1px solid #f0eee8;
+			}
+
+			.job-source {
+				color: #969696;
+				font-size: 10px;
+				font-weight: 700;
+				letter-spacing: .7px;
+				text-transform: uppercase;
+			}
+
+			.apply {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				min-height: 40px;
+				padding: 0 15px;
+				border: 1px solid var(--gold);
+				border-radius: 8px;
+				background: var(--gold);
+				color: #fff;
+				font-size: 12px;
+				font-weight: 800;
+				text-decoration: none;
+				transition: background .2s, border-color .2s, transform .2s;
+			}
+
+			.apply:hover {
+				background: var(--gold-dark);
+				border-color: var(--gold-dark);
+				transform: translateY(-1px);
+			}
+
+			.state-panel {
+				grid-column: 1 / -1;
+				padding: 38px 20px;
+				border: 1px dashed #ded8c7;
+				border-radius: var(--radius);
+				background: #fff;
+				color: var(--muted);
+				text-align: center;
+				line-height: 1.6;
+			}
+
+			.state-panel strong {
+				display: block;
+				margin-bottom: 5px;
+				color: var(--ink);
+				font-size: 16px;
+			}
+
+			.loading-mark {
+				display: inline-block;
+				width: 19px;
+				height: 19px;
+				margin-bottom: 10px;
+				border: 2px solid #eee5cc;
+				border-top-color: var(--gold);
+				border-radius: 50%;
+				animation: spin .8s linear infinite;
+			}
+
+			@keyframes spin { to { transform: rotate(360deg); } }
+
+			.community-section {
+				margin-top: 48px;
+				padding-top: 28px;
+				border-top: 1px solid var(--line);
+			}
+
+			.community-heading {
+				margin: 0 0 8px;
+				font-size: 20px;
+				letter-spacing: -.5px;
+			}
+
+			.community-copy {
+				margin: 0 0 20px;
+				color: var(--muted);
+				font-size: 13px;
+				line-height: 1.7;
+			}
+
+			.blogger-results { min-height: 20px; }
+
+			.site-footer {
+				padding: 24px 0;
+				background: #fff;
+				border-top: 1px solid var(--line);
+			}
+
+			.footer-inner {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				gap: 15px;
+				color: var(--muted);
+				font-size: 12px;
+			}
+			.footer-inner strong { color: var(--ink); }
+			.footer-accent { color: var(--gold-dark); font-weight: 750; }
+			@media (max-width: 900px) {
+				.jobs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+			}
+			@media (max-width: 620px) {
+				.site-shell { width: min(100% - 28px, 1160px); }
+				.topbar-inner { min-height: 68px; }
+				.topbar-note { display: none; }
+				.hero { padding: 48px 0 34px; }
+				.hero h1 { letter-spacing: -1.8px; }
+				.hero-copy { font-size: 14px; }
+				.search-panel { padding: 10px; }
+				.search-hint { display: none; }
+				.jobs { grid-template-columns: 1fr; }
+				.job { padding: 19px; }
+				.results-heading { align-items: center; }
+				.footer-inner { align-items: flex-start; flex-direction: column; }
+			}
+			@media (prefers-reduced-motion: reduce) {
+				*, *::before, *::after {
+						scroll-behavior: auto !important;
+						animation-duration: .01ms !important;
+						transition-duration: .01ms !important;
+				}
+			}
+		</style>
+	</head>
 	<body>
-		<div class="job-body">
-			<h1 class="h1">Axisjobs</h1>
-			<p class="subtitle">Powered by Alreflections</p>
-			<input id="search" type="text" placeholder="Search by title, company, or category…" style="width:100%;max-width:420px;padding:12px 14px;border-radius:10px;border: 2px solid #333;color: #000;margin-bottom:20px;background-color: #eee;" />
-			<div id="status" class="loading">Loading jobs…</div>
-			<div id="jobs" class="jobs"></div>
-			<br>
-			<hr>
-			<div class="blogger-results" data-limit="18" data-search="" data-query="" data-show-image="yes" data-blog="https://jobs.alreflections.net"></div>
-			<footer>Build By Alreflections Friends</footer>
-			<br><br>
-			<script>
-				const API_URL = "https://remotive.com/api/remote-jobs";
-				const jobsContainer = document.getElementById("jobs");
-				const statusText = document.getElementById("status");
-				const searchInput = document.getElementById("search");
-				let allJobs = [];
-				function renderJobs(list) {
-					jobsContainer.innerHTML = "";
-					if (list.length === 0) {
-						jobsContainer.innerHTML = "<p style='color:#94a3b8'>No jobs found.</p>";
+		<header class="topbar">
+			<div class="site-shell topbar-inner">
+				<a class="brand" href="https://alreflections.net" aria-label="Alreflections home">
+					<span class="brand-mark" aria-hidden="true">A</span>
+					<span>
+						<span class="brand-name">Axisjobs</span>
+						<span class="brand-byline">An Alreflections initiative</span>
+					</span>
+				</a>
+				<div class="topbar-note">Discover opportunities. <strong>Move forward.</strong></div>
+			</div>
+		</header>
+		<section class="hero">
+			<div class="site-shell">
+				<div class="eyebrow">Career opportunities</div>
+				<h1>Find work that moves<br><span>you forward.</span></h1>
+				<p class="hero-copy">
+					Explore remote job opportunities from companies around the world.
+					Search roles, discover new possibilities, and take the next step in your career.
+				</p>
+			</div>
+		</section>
+		<main class="main-content">
+			<div class="site-shell">
+				<section class="search-panel" aria-label="Search job listings">
+					<div class="search-wrap">
+						<span class="search-icon" aria-hidden="true">⌕</span>
+						<input id="search" type="search" placeholder="Search job title, company, or category…" autocomplete="off" aria-label="Search jobs">
+					</div>
+					<span class="search-hint">Search opportunities</span>
+				</section>
+				<div class="results-heading">
+					<h2>Latest remote opportunities</h2>
+					<span id="result-count" aria-live="polite">Loading listings…</span>
+				</div>
+				<section id="jobs" class="jobs" aria-live="polite" aria-busy="true">
+					<div class="state-panel">
+						<span class="loading-mark" aria-hidden="true"></span>
+						<strong>Finding opportunities</strong>
+						Please wait while the latest listings load.
+					</div>
+				</section>
+				<section class="community-section">
+					<h2 class="community-heading">More opportunities and insights</h2>
+					<p class="community-copy">
+						Explore additional career-related updates and resources from the Axisjobs community.
+					</p>
+					<div class="blogger-results" data-limit="18" data-search="" data-query="" data-show-image="yes" data-blog="https://jobs.alreflections.net"></div>
+				</section>
+			</div>
+		</main>
+		<footer class="site-footer">
+			<div class="site-shell footer-inner">
+				<span>© <span id="year"></span> <strong>Axisjobs</strong>. All rights reserved.</span>
+				<span>Built with purpose by <span class="footer-accent">Alreflections</span>.</span>
+			</div>
+		</footer>
+		<script>
+			const API_URL = "https://remotive.com/api/remote-jobs";
+			const jobsContainer = document.getElementById("jobs");
+			const statusText = document.getElementById("result-count");
+			const searchInput = document.getElementById("search");
+
+			let allJobs = [];
+
+			function escapeHTML(value) {
+				return String(value ?? "").replace(/[&<>"']/g, character => ({
+						"&": "&amp;",
+						"<": "&lt;",
+						">": "&gt;",
+						'"': "&quot;",
+						"'": "&#39;"
+				})[character]);
+			}
+
+			function renderJobs(list) {
+				jobsContainer.innerHTML = "";
+				jobsContainer.setAttribute("aria-busy", "false");
+				statusText.textContent = `${list.length} ${list.length === 1 ? "opportunity" : "opportunities"}`;
+
+				if (!list.length) {
+						jobsContainer.innerHTML = `
+							<div class="state-panel">
+								<strong>No matching opportunities found</strong>
+								Try a different title, company, or category.
+							</div>`;
 						return;
-					}
-					list.forEach(job => {
-						const jobEl = document.createElement("div");
-						jobEl.className = "job";
-						jobEl.innerHTML = `
+				}
+
+				list.forEach(job => {
+						const company = escapeHTML(job.company_name || "Company");
+						const title = escapeHTML(job.title || "Untitled role");
+						const category = escapeHTML(job.category || "Remote role");
+						const jobType = escapeHTML(job.job_type || "Not specified");
+						const location = escapeHTML(job.candidate_required_location || "Remote");
+						const url = String(job.url || "#");
+						const safeUrl = /^https?:\/\//i.test(url) ? escapeHTML(url) : "#";
+
+						const jobElement = document.createElement("article");
+						jobElement.className = "job";
+						jobElement.innerHTML = `
 							<div>
-								<div class="company">${job.company_name}</div>
-								<h2>${job.title}</h2>
-								<div class="meta">${job.category} • ${job.job_type}</div>
+								<div class="job-topline">
+										<span class="job-label">Remote role</span>
+										<span class="job-type">${jobType}</span>
+								</div>
+								<div class="company">${company}</div>
+								<h3>${title}</h3>
+								<div class="meta">
+										<span>${category}</span>
+										<span>${location}</span>
+								</div>
 							</div>
-							<a class="apply" href="${job.url}" target="_blank">Apply Now</a>
+							<div class="job-bottom">
+								<span class="job-source">Axisjobs listing</span>
+								<a class="apply" href="${safeUrl}" target="_blank" rel="noopener noreferrer">View opportunity ↗</a>
+							</div>
 						`;
-	
-						jobsContainer.appendChild(jobEl);
-					});
-				}
-				async function loadJobs() {
-					try {
-						const response = await fetch(API_URL);
-						const data = await response.json();
-						statusText.style.display = "none";
-						allJobs = data.jobs.slice(0, 50);
-						renderJobs(allJobs);
-					} catch (error) {
-						statusText.textContent = "Failed to load jobs. Try again later.";
-						console.error(error);
-					}
-				}
-				searchInput.addEventListener("input", () => {
-					const query = searchInput.value.toLowerCase();
-					const filtered = allJobs.filter(job =>
-						job.title.toLowerCase().includes(query) ||
-						job.company_name.toLowerCase().includes(query) ||
-						job.category.toLowerCase().includes(query)
-					);
-					renderJobs(filtered);
+						jobsContainer.appendChild(jobElement);
 				});
-				loadJobs();
-			</script>
-		</div>
+			}
+
+			async function loadJobs() {
+				jobsContainer.setAttribute("aria-busy", "true");
+
+				try {
+						const response = await fetch(API_URL);
+
+						if (!response.ok) {
+							throw new Error(`Job service returned ${response.status}`);
+						}
+
+						const data = await response.json();
+						allJobs = Array.isArray(data.jobs) ? data.jobs.slice(0, 50) : [];
+						renderJobs(allJobs);
+				} catch (error) {
+						console.error("Unable to load jobs:", error);
+						jobsContainer.setAttribute("aria-busy", "false");
+						statusText.textContent = "Listings unavailable";
+						jobsContainer.innerHTML = `
+							<div class="state-panel">
+								<strong>We couldn't load the listings right now</strong>
+								Please try again in a little while.
+							</div>`;
+				}
+			}
+
+			searchInput.addEventListener("input", () => {
+				const query = searchInput.value.trim().toLowerCase();
+
+				const filteredJobs = allJobs.filter(job => {
+						const searchableText = [
+							job.title,
+							job.company_name,
+							job.category,
+							job.job_type,
+							job.candidate_required_location
+						].join(" ").toLowerCase();
+
+						return searchableText.includes(query);
+				});
+
+				renderJobs(filteredJobs);
+			});
+
+			document.getElementById("year").textContent = new Date().getFullYear();
+			loadJobs();
+		</script>
+
+		<!-- Existing site integrations retained -->
+		<script defer src="https://reserve.alreflections.net/treateAlreflectionsBlogger.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7993870430763010" crossorigin="anonymous"></script>
 	</body>
-	<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7993870430763010" crossorigin="anonymous"></script>
-	<script src='https://reserve.alreflections.net/treateAlreflectionsBlogger.js' defer></script>
-	<script src='https://onetag.pages.dev/postLoader-V1.js' defer></script>
 </html>
