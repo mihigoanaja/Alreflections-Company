@@ -126,7 +126,15 @@
 				font-size: 16px;
 				line-height: 1.75;
 			}
-
+			.nav-link {
+				color: var(--muted);
+				text-decoration: none;
+				font-size: .92rem;
+				font-weight: 650;
+			}
+			.nav-link:hover {
+				color: var(--gold-dark);
+			}
 			.main-content { padding: 36px 0 54px; }
 
 			.search-panel {
@@ -397,6 +405,7 @@
 				.jobs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 			}
 			@media (max-width: 620px) {
+				.nav-link {display: none;}
 				.site-shell { width: min(100% - 28px, 1160px); }
 				.topbar-inner { min-height: 68px; }
 				.topbar-note { display: none; }
@@ -429,7 +438,12 @@
 						<span class="brand-byline">An Alreflections initiative</span>
 					</span>
 				</a>
-				<div class="topbar-note">Discover opportunities. <strong>Move forward.</strong></div>
+				<div class="topbar-note">
+					Discover opportunities.
+					<a class="nav-link" href="freelancer">
+						Freelancing platforms ↘
+					</a>
+				</div>
 			</div>
 		</header>
 		<section class="hero">
