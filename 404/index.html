@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex, follow">
+<title>404 - Page Not Found | Alreflections</title>
+
+<style>
+:root {
+    --gold: #b88b01;
+    --gold-light: #dba91b;
+    --dark: #202020;
+    --muted: #686868;
+    --white: #ffffff;
+    --soft: #faf9f6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1160px, 91%);
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    border-bottom: 1px solid #f1eee6;
+    background: rgba(255,255,255,.97);
+}
+
+.navbar {
+    min-height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 52px;
+    height: 52px;
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--gold);
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.brand-name {
+    font-size: 23px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.brand-tagline {
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.home-btn,
+.primary-btn {
+    background: var(--gold);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-weight: bold;
+    display: inline-block;
+    transition: .25s;
+}
+
+.home-btn:hover,
+.primary-btn:hover {
+    background: #977000;
+    transform: translateY(-2px);
+}
+
+/* ERROR SECTION */
+
+.error-section {
+    padding: 85px 0 95px;
+    overflow: hidden;
+}
+
+.error-grid {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.error-number {
+    font-size: clamp(110px, 19vw, 185px);
+    font-weight: 800;
+    color: var(--gold);
+    line-height: .95;
+    letter-spacing: -9px;
+}
+
+.error-content h1 {
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.2;
+    margin: 15px 0 22px;
+}
+
+.gold-line {
+    width: 105px;
+    height: 3px;
+    background: var(--gold);
+    margin-bottom: 25px;
+}
+
+.error-content p {
+    max-width: 480px;
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 28px;
+}
+
+.secondary-btn {
+    padding: 11px 22px;
+    border: 1px solid var(--gold);
+    border-radius: 7px;
+    color: var(--gold);
+    font-weight: bold;
+    transition: .25s;
+}
+
+.secondary-btn:hover {
+    background: var(--gold);
+    color: white;
+}
+
+/* BRAND ILLUSTRATION */
+
+.illustration {
+    min-height: 330px;
+    background:
+        radial-gradient(circle, #f7edce 0%, #fff 66%);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.big-a {
+    font-family: Georgia, serif;
+    font-size: 230px;
+    line-height: 1;
+    font-weight: bold;
+    color: var(--gold);
+    text-shadow: 5px 8px 0 #e8d49c;
+}
+
+.sun-symbol {
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 95px;
+    height: 95px;
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--gold);
+    font-size: 25px;
+    font-weight: bold;
+    background: white;
+}
+
+.illustration-caption {
+    position: absolute;
+    bottom: 5px;
+    right: 0;
+    color: var(--muted);
+    font-size: 13px;
+    font-style: italic;
+    max-width: 170px;
+    text-align: center;
+}
+
+/* STATISTICS */
+
+.stats {
+    background: var(--soft);
+    padding: 30px 0;
+    border-top: 1px solid #f1eee6;
+    border-bottom: 1px solid #f1eee6;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    text-align: center;
+}
+
+.stat strong {
+    display: block;
+    font-size: 25px;
+    color: var(--gold);
+}
+
+.stat span {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 55px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr 1fr;
+    gap: 45px;
+}
+
+.footer h3 {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.footer h3::after {
+    content: "";
+    display: block;
+    width: 30px;
+    height: 2px;
+    background: var(--gold);
+    margin-top: 9px;
+}
+
+.footer p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.footer ul {
+    list-style: none;
+}
+
+.footer li {
+    margin-bottom: 9px;
+    font-size: 13px;
+}
+
+.footer li a:hover {
+    color: var(--gold);
+}
+
+.socials {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.socials a {
+    width: 37px;
+    height: 37px;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.socials a:hover {
+    background: var(--gold);
+    color: white;
+}
+
+/* QUOTE */
+
+.quote {
+    margin-top: 45px;
+    padding: 22px 28px;
+    background: linear-gradient(100deg, #a77b00, #d8a400);
+    border-radius: 8px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.quote p {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.quote a {
+    border: 1px solid white;
+    padding: 9px 18px;
+    border-radius: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.quote a:hover {
+    background: white;
+    color: var(--gold);
+}
+
+/* COPYRIGHT */
+
+.copyright {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 25px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.copyright a:hover {
+    color: var(--gold);
+}
+
+/* RESPONSIVENESS */
+
+@media(max-width: 850px) {
+    .nav-links {
+        display: none;
+    }
+
+    .error-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .illustration {
+        min-height: 280px;
+        max-width: 450px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .big-a {
+        font-size: 180px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-grid > :nth-child(2) {
+        grid-column: span 2;
+        grid-row: 1;
+    }
+}
+
+@media(max-width: 550px) {
+    .navbar {
+        min-height: 72px;
+    }
+
+    .brand-name {
+        font-size: 17px;
+        letter-spacing: 1px;
+    }
+
+    .brand-tagline {
+        font-size: 8px;
+    }
+
+    .logo {
+        width: 43px;
+        height: 43px;
+        font-size: 19px;
+    }
+
+    .home-btn {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    .error-section {
+        padding: 60px 0;
+    }
+
+    .error-number {
+        font-size: 120px;
+    }
+
+    .error-content h1 {
+        font-size: 30px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 25px;
+    }
+
+    .stat:last-child {
+        grid-column: span 2;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-grid > :nth-child(2) {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .quote {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .copyright {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+
+        <a href="/" class="brand">
+            <div class="logo">16</div>
+            <div>
+                <div class="brand-name">ALREFLECTIONS</div>
+                <div class="brand-tagline">
+                    Creating fair opportunities to influence growth.
+                </div>
+            </div>
+        </a>
+
+        <nav class="nav-links">
+            <a href="/">Home</a>
+            <a href="/about">About Us</a>
+            <a href="/work">Our Work</a>
+            <a href="/initiatives">Initiatives</a>
+            <a href="/blog">Blog</a>
+            <a href="/contact">Contact</a>
+        </nav>
+
+        <a href="/" class="home-btn">⌂ &nbsp; Back to Home</a>
+
+    </div>
+</header>
+
+<main>
+
+<section class="error-section">
+    <div class="container error-grid">
+
+        <div class="error-content">
+
+            <div class="error-number">404</div>
+
+            <h1>Page Not Found</h1>
+
+            <div class="gold-line"></div>
+
+            <p>
+                We can't seem to find the page you're looking for.
+                It might have been moved, deleted, or the link
+                may be incorrect.
+            </p>
+
+            <p>Let's get you back on track.</p>
+
+            <div class="actions">
+                <a href="/" class="primary-btn">
+                    ← &nbsp; Go to Homepage
+                </a>
+
+                <a href="/work" class="secondary-btn">
+                    Explore Our Work &nbsp; →
+                </a>
+            </div>
+
+        </div>
+
+        <div class="illustration">
+
+            <div class="big-a">A</div>
+
+            <div class="sun-symbol">16</div>
+
+            <div class="illustration-caption">
+                A world free from conflicts based on competition.
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="stats">
+    <div class="container stats-grid">
+
+        <div class="stat">
+            <strong>5,000+</strong>
+            <span>Clients Served</span>
+        </div>
+
+        <div class="stat">
+            <strong>1,200+</strong>
+            <span>Students Trained</span>
+        </div>
+
+        <div class="stat">
+            <strong>200+</strong>
+            <span>Programs Developed</span>
+        </div>
+
+        <div class="stat">
+            <strong>53</strong>
+            <span>Web Properties</span>
+        </div>
+
+        <div class="stat">
+            <strong>16</strong>
+            <span>Guiding Pillars</span>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="/about">› &nbsp; About Alreflections</a></li>
+                    <li><a href="/initiatives">› &nbsp; Our Initiatives</a></li>
+                    <li><a href="/work">› &nbsp; Projects & Platforms</a></li>
+                    <li><a href="/blog">› &nbsp; Blog & News</a></li>
+                    <li><a href="/contact">› &nbsp; Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>About Alreflections</h3>
+
+                <p>
+                    Alreflections is a digital company building
+                    platforms, solutions, and opportunities that
+                    empower people and organizations to grow,
+                    connect, and make an impact across Africa
+                    and beyond.
+                </p>
+
+                <br>
+
+                <a href="/about" class="secondary-btn">
+                    Learn More About Us →
+                </a>
+            </div>
+
+            <div>
+                <h3>Stay Connected</h3>
+
+                <p>
+                    Follow our journey and get the latest updates
+                    on our projects and initiatives.
+                </p>
+
+                <div class="socials">
+                    <a href="https://facebook.com/alreflections"
+                       aria-label="Facebook">f</a>
+
+                    <a href="https://linkedin.com/company/alreflections"
+                       aria-label="LinkedIn">in</a>
+
+                    <a href="https://youtube.com/@alreflections"
+                       aria-label="YouTube">▶</a>
+
+                    <a href="https://x.com/alreflections"
+                       aria-label="X">X</a>
+
+                    <a href="mailto:support@alreflections.net"
+                       aria-label="Email">@</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="quote">
+            <p>
+                "We don't just build websites and software.
+                We build possibilities."<br>
+                — Alreflections
+            </p>
+
+            <a href="/contact">Join The Movement →</a>
+        </div>
+
+        <div class="copyright">
+
+            <span>
+                © <span id="year"></span> Alreflections.
+                All rights reserved.
+            </span>
+
+            <span>
+                <a href="/privacy">Privacy Policy</a>
+                &nbsp; | &nbsp;
+                <a href="/terms">Terms of Service</a>
+                &nbsp; | &nbsp;
+                <a href="/cookies">Cookie Policy</a>
+            </span>
+
+            <span>Built with Purpose. Driven by Impact. ♥</span>
+
+        </div>
+
+    </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
