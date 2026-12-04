@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="theme-color" content="#ffffff">
+		<title>Daily Horoscope — Your day, in perspective</title>
+		<style>
+			:root{--gold:#b88b01;--gold-dark:#8d6900;--ink:#242424;--muted:#77736a;--line:#ece8df;--paper:#fff;--soft:#faf8f3;--gold-soft:#f8f1dc;--shadow:0 14px 40px rgba(43,35,12,.06)}
+			*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}button,a{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+			header{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-weight:800;letter-spacing:.11em;font-size:14px}.brand-mark{width:34px;height:34px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:18px}.nav-note{font-size:12px;color:var(--muted)}
+			.hero{padding:64px 0 35px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#fbf7e9 0%,#fff 62%)}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dark)}h1{font-family:Georgia,serif;font-size:clamp(38px,6vw,62px);line-height:1.06;font-weight:500;letter-spacing:-.04em;margin:13px 0 14px}.hero p{max-width:580px;margin:0 auto;color:var(--muted);font-size:15px}.date-line{margin-top:22px;color:#8a806a;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+			main{padding:30px 0 70px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:0 0 17px}.section-head h2{font:500 25px Georgia,serif;margin:0}.section-head p{font-size:12px;color:var(--muted);margin:4px 0 0}.sign-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.sign{background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px 8px 12px;text-align:center;transition:.18s ease;color:var(--ink)}.sign:hover{border-color:#d6bd71;transform:translateY(-2px);box-shadow:var(--shadow)}.sign.active{border-color:var(--gold);background:var(--gold-soft);box-shadow:inset 0 0 0 1px var(--gold)}.glyph{font:30px Georgia,serif;color:var(--gold-dark);line-height:1.2}.sign-name{font-size:12px;font-weight:750;margin-top:6px}.sign-dates{font-size:10px;color:var(--muted);margin-top:2px}
+			.reading-area{margin-top:34px;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(230px,.8fr);gap:16px;align-items:stretch}.reading-card,.side-card{border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:var(--shadow)}.reading-card{padding:27px 29px;min-height:300px}.reading-top{display:flex;justify-content:space-between;align-items:start;gap:15px}.sign-title{display:flex;align-items:center;gap:13px}.big-glyph{font:48px Georgia,serif;color:var(--gold)}.sign-title h2{font:500 30px Georgia,serif;margin:0}.sign-title p{margin:2px 0 0;color:var(--muted);font-size:12px}.score{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:9px 12px;text-align:center;min-width:74px}.score strong{display:block;font:500 23px Georgia,serif;color:var(--gold-dark)}.score span{font-size:9px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}.period-tabs{display:flex;gap:7px;margin:23px 0 17px}.tab{border:1px solid var(--line);background:white;border-radius:99px;padding:7px 13px;font-size:11px;font-weight:700;color:var(--muted)}.tab.active{background:var(--ink);color:#fff;border-color:var(--ink)}.reading-text{font:18px/1.8 Georgia,serif;color:#39362f;margin:0;min-height:104px}.loading{color:var(--muted);font:italic 16px Georgia,serif}.reading-footer{border-top:1px solid var(--line);margin-top:23px;padding-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px}.updated{font-size:10px;color:var(--muted)}.actions{display:flex;gap:7px}.action{border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px 10px;font-size:11px;font-weight:700;color:#5d574b}.action:hover{border-color:var(--gold);color:var(--gold-dark)}.side-card{padding:23px;background:var(--soft)}.side-card h3{font:500 21px Georgia,serif;margin:0 0 9px}.side-card p{font-size:12px;color:var(--muted);margin:0 0 17px}.tip{border-top:1px solid #e9e2d2;padding:12px 0;font-size:12px;color:#5d574b}.tip b{color:var(--gold-dark);display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px}
+			.status{margin-top:13px;font-size:11px;color:var(--muted);min-height:18px}.status.error{color:#a44b36}.credit{margin-top:27px;text-align:center;font-size:11px;color:var(--muted)}.credit a{color:var(--gold-dark);font-weight:700;text-decoration:none}.disclaimer{max-width:760px;margin:11px auto 0;text-align:center;font-size:10px;color:#969087}
+			footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;align-items:center}.foot strong{color:var(--ink);letter-spacing:.08em}
+			@media(max-width:800px){.sign-grid{grid-template-columns:repeat(4,1fr)}.reading-area{grid-template-columns:1fr}.side-card{display:grid;grid-template-columns:1fr 1fr;gap:8px 20px}.side-card h3,.side-card>p{grid-column:1/-1}.tip{margin:0}}
+			@media(max-width:520px){.wrap{width:min(100% - 26px,1120px)}header{height:65px}.nav-note{display:none}.hero{padding:48px 0 27px}.sign-grid{grid-template-columns:repeat(3,1fr);gap:8px}.sign{padding:12px 5px}.reading-card{padding:20px 17px}.sign-title h2{font-size:25px}.big-glyph{font-size:40px}.reading-text{font-size:17px}.reading-footer{align-items:flex-start;flex-direction:column}.side-card{display:block}.tip{margin-top:8px}.foot{flex-direction:column;text-align:center}}
+		</style>
+	</head>
+	<body>
+		<header><div class="wrap nav"><a class="brand" href="#"><span class="brand-mark">✦</span><span>DAILY HOROSCOPE</span></a><span class="nav-note">A little perspective for every day</span></div></header>
+		<section class="hero"><div class="wrap"><div class="eyebrow">Your daily cosmic snapshot</div><h1>Make space for<br>new perspectives.</h1><p>Choose your zodiac sign and explore today's reading. A thoughtful pause, a fresh perspective, and a moment to reflect.</p><div class="date-line" id="todayDate"></div></div></section>
+		<main class="wrap">
+			<div class="section-head"><div><h2>Choose your sign</h2><p>Select a zodiac sign to reveal its reading.</p></div></div>
+			<div class="sign-grid" id="signGrid" aria-label="Zodiac signs"></div>
+			<section class="reading-area" aria-live="polite">
+				<article class="reading-card">
+					<div class="reading-top"><div class="sign-title"><div class="big-glyph" id="bigGlyph">♈</div><div><h2 id="selectedName">Aries</h2><p id="selectedDates">March 21 – April 19</p></div></div><div class="score"><strong id="score">—</strong><span>Daily score</span></div></div>
+					<div class="period-tabs" role="group" aria-label="Reading date"><button class="tab active" data-day="0">Today</button><button class="tab" data-day="-1">Yesterday</button><button class="tab" data-day="1">Tomorrow</button></div>
+					<p class="reading-text loading" id="readingText">Connecting to today's horoscope…</p>
+					<div class="status" id="status" role="status"></div>
+					<div class="reading-footer"><span class="updated" id="readingDate">Daily reading</span><div class="actions"><button class="action" id="copyBtn">Copy reading</button><button class="action" id="shareBtn">Share</button></div></div>
+				</article>
+				<aside class="side-card"><h3>A moment to reflect</h3><p>Use your reading as a prompt for reflection, not a fixed prediction. Your choices and actions remain your own.</p><div class="tip"><b>Explore</b>Read the message with an open mind.</div><div class="tip"><b>Reflect</b>Consider what feels relevant to your day.</div><div class="tip"><b>Act</b>Make decisions using your own judgement.</div></aside>
+			</section>
+			<div class="credit">Horoscope data provided by <a href="https://zodiactimeline.com" target="_blank" rel="noopener">Zodiac Timeline</a>.</div>
+			<p class="disclaimer">Astrology content is provided for entertainment and personal reflection only. It is not scientific guidance or a substitute for professional, medical, legal or financial advice.</p>
+		</main>
+		<footer><div class="wrap foot"><strong>DAILY HOROSCOPE</strong><span>A simple daily moment, wherever you are.</span><span>Powered by Alreflections</span></div></footer>
+		<script>
+			const SIGNS=[
+				{name:"Aries",key:"aries",glyph:"♈",dates:"March 21 – April 19"},
+				{name:"Taurus",key:"taurus",glyph:"♉",dates:"April 20 – May 20"},
+				{name:"Gemini",key:"gemini",glyph:"♊",dates:"May 21 – June 20"},
+				{name:"Cancer",key:"cancer",glyph:"♋",dates:"June 21 – July 22"},
+				{name:"Leo",key:"leo",glyph:"♌",dates:"July 23 – August 22"},
+				{name:"Virgo",key:"virgo",glyph:"♍",dates:"August 23 – September 22"},
+				{name:"Libra",key:"libra",glyph:"♎",dates:"September 23 – October 22"},
+				{name:"Scorpio",key:"scorpio",glyph:"♏",dates:"October 23 – November 21"},
+				{name:"Sagittarius",key:"sagittarius",glyph:"♐",dates:"November 22 – December 21"},
+				{name:"Capricorn",key:"capricorn",glyph:"♑",dates:"December 22 – January 19"},
+				{name:"Aquarius",key:"aquarius",glyph:"♒",dates:"January 20 – February 18"},
+				{name:"Pisces",key:"pisces",glyph:"♓",dates:"February 19 – March 20"}
+			];
+			const API="https://zodiactimeline.com/feed.xml";
+			let selected=localStorage.getItem("dailyHoroscopeSign")||"aries";
+			let selectedDay=0,feedItems=[],currentReading=null;
+			const $=id=>document.getElementById(id);
+			function localDate(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")}
+			function prettyDate(s){const d=new Date(s+"T12:00:00");return d.toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric",year:"numeric"})}
+			$("todayDate").textContent=new Date().toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric",year:"numeric"});
+			function renderSigns(){
+				$("signGrid").innerHTML=SIGNS.map(s=>`<button class="sign ${s.key===selected?"active":""}" data-sign="${s.key}" aria-pressed="${s.key===selected}"><div class="glyph">${s.glyph}</div><div class="sign-name">${s.name}</div><div class="sign-dates">${s.dates}</div></button>`).join("");
+				$("signGrid").querySelectorAll("[data-sign]").forEach(b=>b.addEventListener("click",()=>selectSign(b.dataset.sign)));
+			}
+			function selectSign(key){selected=key;localStorage.setItem("dailyHoroscopeSign",key);renderSigns();renderReading()}
+			function parseFeed(xmlText){
+				const xml=new DOMParser().parseFromString(xmlText,"application/xml");
+				if(xml.querySelector("parsererror"))throw new Error("The horoscope feed could not be read.");
+				return [...xml.querySelectorAll("item")].map(item=>{
+					const get=(tag)=>{let n=item.getElementsByTagName(tag)[0];if(!n)n=item.getElementsByTagNameNS("*",tag.replace(/^zt:/,""))[0];return n?.textContent?.trim()||""};
+					return {sign:get("zt:sign").toLowerCase(),date:get("zt:date"),score:get("zt:score"),text:get("description"),title:get("title")};
+				}).filter(x=>x.sign&&x.date&&x.text);
+			}
+			async function loadFeed(){
+				const cacheKey="dailyHoroscopeFeed_"+localDate();
+				try{
+					const cached=localStorage.getItem(cacheKey);
+					if(cached){const parsed=JSON.parse(cached);if(Array.isArray(parsed)&&parsed.length){feedItems=parsed;return}}
+				}catch(e){}
+				const response=await fetch(API,{cache:"no-store"});
+				if(!response.ok)throw new Error("The horoscope service returned an error ("+response.status+").");
+				const parsed=parseFeed(await response.text());
+				if(!parsed.length)throw new Error("No horoscope readings were found in the feed.");
+				feedItems=parsed;
+				try{localStorage.setItem(cacheKey,JSON.stringify(parsed));}catch(e){}
+			}
+			function targetDate(){const d=new Date();d.setDate(d.getDate()+selectedDay);return localDate(d)}
+			function renderReading(){
+				const sign=SIGNS.find(s=>s.key===selected);
+				$("bigGlyph").textContent=sign.glyph;$("selectedName").textContent=sign.name;$("selectedDates").textContent=sign.dates;
+				document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",Number(b.dataset.day)===selectedDay));
+				const item=feedItems.find(x=>x.sign===selected&&x.date===targetDate());
+				currentReading=item||null;
+				if(!item){
+					$("readingText").className="reading-text loading";$("readingText").textContent=feedItems.length?"No reading is available for this date. Try another day.":"Loading your reading…";
+					$("score").textContent="—";$("readingDate").textContent="Daily reading";return;
+				}
+				$("readingText").className="reading-text";$("readingText").textContent=item.text;
+				$("score").textContent=item.score?Number(item.score).toFixed(1)+"/10":"—";
+				$("readingDate").textContent=prettyDate(item.date);
+				$("status").textContent="";
+			}
+			document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{selectedDay=Number(b.dataset.day);renderReading()}));
+			$("copyBtn").addEventListener("click",async()=>{
+				if(!currentReading)return;const s=SIGNS.find(x=>x.key===selected);
+				const text=`${s.name} Horoscope — ${prettyDate(currentReading.date)}\n\n${currentReading.text}\n\nPowered by Zodiac Timeline`;
+				try{await navigator.clipboard.writeText(text);$("status").textContent="Reading copied to clipboard."}catch(e){$("status").textContent="Copy is not available in this browser."}
+			});
+			$("shareBtn").addEventListener("click",async()=>{
+				if(!currentReading)return;const s=SIGNS.find(x=>x.key===selected);
+				const data={title:`${s.name} Daily Horoscope`,text:`${s.name} — ${prettyDate(currentReading.date)}\n\n${currentReading.text}\n\nPowered by Zodiac Timeline`,url:location.href};
+				try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(data.text+"\n"+data.url);$("status").textContent="Share text copied."}}catch(e){}
+			});
+			async function init(){
+				renderSigns();$("readingText").textContent="Loading today's reading…";
+				try{await loadFeed();renderReading()}
+				catch(error){
+					$("readingText").className="reading-text";$("readingText").textContent="We couldn't load the horoscope right now. Please check your connection and try again."; $("status").className="status error";$("status").textContent=error.message;$("score").textContent="—";
+					const retry=document.createElement("button");retry.className="action";retry.textContent="Try again";retry.addEventListener("click",()=>{retry.remove();init()});$("status").append(" ");$("status").append(retry);
+				}
+			}
+			init();
+		</script>
+	</body>
+</html>
