@@ -539,5 +539,29 @@
 		"url": "https://voicedsc.pages.dev",
 		"category": "Podcast Platform",
 		"description": "Web-based podcast streaming platform created by Alreflections"
+	},
+	{
+		"name": "Bulkposter",
+		"url": "https://bulkposter.totalh.net"
+	},
+	{
+		"name": "Feedspool",
+		"url": "https://feedspool.synergize.co"
+	},
+	{
+		"name": "Media Channels by Alreflections",
+		"url": "https://mediachannels.totalh.net"
+	},
+	{
+		"name": "Feedsbanker",
+		"url": "https://feedsbanker.synergize.co"
+	},
+	{
+		"name": "Rwanda Academic Press",
+		"url": "https://rwandaacademicpress.synergize.co"
+	},
+	{
+		"name": "Veritas Business Press",
+		"url": "https://veritasbusinesspress.synergize.co"
 	}
 ]
