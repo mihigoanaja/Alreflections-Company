@@ -1,0 +1,454 @@
+<!Doctype HTML>
+<html>
+	<head>
+		<title>Alreflections Podcast Platforms</title>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="preconnect" href="//onetag.alreflections.net">
+		<link rel="preconnect" href="//stylemate.alreflections.net">
+		<link rel="preconnect" href="//reserve.alreflections.net">
+		<link rel="dns-prefect" href="//corsload.eranajam123.workers.dev">
+		<link rel="dns-prefect" href="//onetag.pages.dev">
+		<link rel="dns-prefect" href="//showcaseitchio.pages.dev">
+		<link rel="dns-prefect" href="//cdn.jsdelivr.net">
+		<meta property="og:image" content="https://lh3.googleusercontent.com/d/1DesJHfDfgca2dSKgBNGIRZ4ha7PUfWbT" />
+		<meta name="twitter:image" content="https://lh3.googleusercontent.com/d/1DesJHfDfgca2dSKgBNGIRZ4ha7PUfWbT" />
+		<meta name="author" content="Mihigo ER Anaja" />
+		<meta name="description" content="These are multiple podcast streaming platform by Alreflections. Designed to empower podcasting and to promote clarity.">
+		<link rel="stylesheet" href="https://stylemate.alreflections.net/css/STYLEMATE-1.0.0.min.css">
+		<link rel="stylesheet" href="../custom/assets/css/gold-theme-1.css"/>
+		<link rel="canonical" href="https://company.alreflections.net/podcast-platforms/" />
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "Organization",
+				"name": "Alreflections Podcast Platforms",
+				"alternateName": "Alreflections Podcasts",
+				"url": "https://company.alreflections.net/podcast-platforms/",
+				"logo": "https://www.alreflections.net/favicon.ico",
+				"description": "These are multiple podcast streaming platform by Alreflections. Designed to empower podcasting and to promote clarity.",
+				"parentOrganization": {
+					"@type": "Organization",
+					"name": "Alreflections",
+					"url": "https://www.alreflections.net/"
+				},
+				"address": {
+					"@type": "PostalAddress",
+					"addressLocality": "New York",
+					"addressCountry": "US"
+				},
+				"contactPoint": {
+					"@type": "ContactPoint",
+					"telephone": "+250792548478",
+					"contactType": "customer service",
+					"email": "support@alreflections.net"
+				}
+			}
+		</script>
+		<style>
+			html,body {
+				margin: 0px;
+			}
+			section {
+				padding: 50px 20px;
+			}
+		</style>
+		<style>
+			.multibox {
+				display: flex;
+				list-style-type: none;
+				gap: 25px;
+				flex-wrap: wrap;
+				justify-content: space-between;
+				padding: 0px;
+			}
+			.box-item {
+				display: flex;
+				width: 30%;
+				background-color: #fed;
+				border-radius: 10px;
+				box-shadow: 0 0 2px 1px #3335;
+				justify-content: space-between;
+				align-items: center;
+			}
+			.box-text {
+				padding: 10px;
+			}
+			.box-link {
+				font-family: arial;
+				font-size: 45px;
+				text-decoration: none;
+				background-color: #eef;
+				color: #b81;
+				height: 100%;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				box-shadow: 0 0 2px 1px #3335;
+				border-top-right-radius: 10px;
+				border-bottom-right-radius: 10px;
+			}
+			.box-link>span {
+				padding: 20px;
+			}
+			.box-link:hover {
+				background-color: #b81;
+				color: #fff;
+			}
+			@media (orientation: portrait) {
+				.box-item {
+					width: 100%;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<header>
+			<h1>Alreflections Podcast Platforms</h1>
+		</header>
+		<center>
+			<p>These are multiple podcast streaming platform by Alreflections. Designed to empower podcasting and to promote clarity.</p>
+		</center>
+		<section>
+			<script data-limit="120" data-max-width="1100">
+				(async () => {
+					/*
+						ALREFLECTIONS PROJECTS WIDGET
+						=============================
+
+						Optional datasets:
+						data-limit
+						data-max-width
+
+						Example:
+						<\script src="projects-widget.js"
+							data-limit="6"
+							data-max-width="1100">
+						<\/script>
+					*/
+
+					var rnd = parseInt(Math.random() * 1000);
+					document.write(`<div id="e-${rnd}" class="alprojects-widget"></div>`);
+
+					var target = document.getElementById(`e-${rnd}`);
+					var script = document.currentScript;
+
+					var limit = Math.max(1, Math.min(
+						50,
+						parseInt(script?.dataset?.limit) || 6
+					));
+
+					var maxWidth = script?.dataset?.maxWidth;
+
+					var API = "https://company.alreflections.net/custom/assets/json/projects.json";
+
+					// Validate width.
+					if (maxWidth && !/^[0-9.]+(px|rem|em|%|vw)$/.test(maxWidth)) {
+						maxWidth = (0+maxWidth) && maxWidth+"px" || null;
+					}
+
+					async function getProjects() {
+						// Share the same request between multiple widget instances.
+						if (!window.__alreflectionsProjectsRequest) {
+							window.__alreflectionsProjectsRequest = fetch(API)
+								.then(response => {
+									if (!response.ok) {
+										throw new Error("Failed to fetch projects.");
+									}
+
+									return response.json();
+								})
+								.then(data => {
+									if (!Array.isArray(data)) {
+										throw new Error("Invalid projects dataset.");
+									}
+
+									return data;
+								})
+								.catch(error => {
+									window.__alreflectionsProjectsRequest = null;
+									throw error;
+								});
+						}
+
+						return await window.__alreflectionsProjectsRequest;
+					}
+
+					// Randomize projects using Fisher-Yates shuffle.
+					function shuffle(array) {
+						var result = [...array];
+
+						for (var i = result.length - 1; i > 0; i--) {
+							var j = Math.floor(Math.random() * (i + 1));
+
+							[result[i], result[j]] = [result[j], result[i]];
+						}
+
+						return result;
+					}
+
+					// Validate project URLs.
+					function validURL(value) {
+						try {
+							var url = new URL(value);
+
+							return url.protocol === "https:" ||
+								   url.protocol === "http:";
+						} catch (error) {
+							return false;
+						}
+					}
+
+					// Create HTML elements safely.
+					function createElement(tag, className, content) {
+						var element = document.createElement(tag);
+
+						element.className = className;
+
+						if (content !== undefined) {
+							element.textContent = content;
+						}
+
+						return element;
+					}
+
+					// Load widget stylesheet only once.
+					if (!document.getElementById("alprojects-widget-style")) {
+
+						var style = document.createElement("style");
+
+						style.id = "alprojects-widget-style";
+
+						style.textContent = `
+							.alprojects-widget {
+								font-family: Arial, sans-serif;
+								width: 100%;
+								${maxWidth ? `max-width:${maxWidth};margin:20px auto;` : ""}
+								color: #222;
+								box-sizing: border-box;
+							}
+
+							.alprojects-widget * {
+								box-sizing: border-box;
+							}
+
+							.alprojects-grid {
+								display: grid;
+								grid-template-columns: repeat(
+									auto-fit,
+									minmax(min(100%, 210px), 1fr)
+								);
+								gap: 16px;
+								width: 100%;
+							}
+
+							.alprojects-card {
+								display: flex;
+								flex-direction: column;
+								min-width: 0;
+								background: #fff;
+								border: 1px solid #e8e8e8;
+								border-radius: 12px;
+								padding: 19px;
+								transition: transform .2s, box-shadow .2s;
+							}
+
+							.alprojects-card:hover {
+								transform: translateY(-4px);
+								box-shadow: 0 7px 22px rgba(0,0,0,.08);
+							}
+
+							.alprojects-top {
+								display: flex;
+								align-items: center;
+								justify-content: space-between;
+								gap: 10px;
+								margin-bottom: 17px;
+							}
+
+							.alprojects-icon {
+								display: flex;
+								align-items: center;
+								justify-content: center;
+								width: 42px;
+								height: 42px;
+								flex-shrink: 0;
+								border-radius: 20px;
+								background: #fff6dc;
+								color: #057;
+								font-size: 17px;
+								font-weight: bold;
+								box-shadow: inset 0 0 15px #b81;
+							}
+
+							.alprojects-category {
+								font-size: 10px;
+								color: #997400;
+								background-color: #fff;
+								padding: 10px;
+								border-radius: 10px;
+								line-height: 1.4;
+								box-shadow: 0 0 8px #2575, 0 0 1px #3333;
+								font-weight: bold;
+							}
+
+							.alprojects-name {
+								font-size: 17px;
+								font-weight: 700;
+								line-height: 1.35;
+								margin: 0 0 9px;
+								color: #222;
+							}
+
+							.alprojects-description {
+								font-size: 13px;
+								color: #666;
+								line-height: 1.65;
+								margin: 0 0 20px;
+								flex-grow: 1;
+							}
+
+							.alprojects-btn {
+								display: block;
+								width: 100%;
+								padding: 11px;
+								border-radius: 7px;
+								background: #860;
+								color: #fff !important;
+								text-decoration: none !important;
+								text-align: center;
+								font-size: 13px;
+								font-weight: 600;
+								transition: background .2s;
+							}
+
+							.alprojects-btn:hover {
+								background: #b88b01;
+								color: #fff !important;
+							}
+
+							.alprojects-status {
+								padding: 20px;
+								text-align: center;
+								font-size: 13px;
+								color: #777;
+							}
+						`;
+
+						document.head.appendChild(style);
+					}
+
+					try {
+
+						target.innerHTML = `
+							<div class="alprojects-status">
+								Discovering projects...
+							</div>
+						`;
+
+						var projects = await getProjects();
+
+						// Keep only valid projects.
+						var available = projects.filter(project =>
+							project &&
+							typeof project.name === "string" &&
+							project.name.trim() &&
+							validURL(project.url) &&
+							project?.category == "Podcast Platform"
+						);
+
+						// Randomly select projects.
+						var selected = shuffle(available).slice(0, limit);
+
+						if (!selected.length) {
+							throw new Error("No valid projects available.");
+						}
+
+						var grid = createElement("div", "alprojects-grid");
+
+						selected.forEach(project => {
+
+							var card = createElement("div", "alprojects-card");
+
+							// Project header.
+							var top = createElement("div", "alprojects-top");
+
+							var icon = createElement(
+								"div",
+								"alprojects-icon",
+								project.name.trim().charAt(0).toUpperCase()
+							);
+
+							top.appendChild(icon);
+
+							// Optional category.
+							if (project.category) {
+								var category = createElement(
+									"span",
+									"alprojects-category",
+									project.category
+								);
+
+								top.appendChild(category);
+							}
+
+							// Project name.
+							var name = createElement(
+								"h3",
+								"alprojects-name",
+								project.name
+							);
+
+							card.appendChild(top);
+							card.appendChild(name);
+
+							// Optional description.
+							if (project.description) {
+								var description = createElement(
+									"p",
+									"alprojects-description",
+									project.description
+								);
+
+								card.appendChild(description);
+							}
+
+							// Project link.
+							var link = createElement(
+								"a",
+								"alprojects-btn",
+								"Explore Project"
+							);
+
+							link.href = new URL(project.url).href;
+							link.target = "_blank";
+							link.rel = "noopener noreferrer";
+
+							card.appendChild(link);
+
+							grid.appendChild(card);
+						});
+
+						target.replaceChildren(grid);
+
+					} catch (error) {
+
+						console.error("Alreflections Projects Widget:", error);
+
+						target.replaceChildren(
+							createElement(
+								"div",
+								"alprojects-status",
+								"Projects are temporarily unavailable."
+							)
+						);
+					}
+
+				})();
+			</script>
+		</section>
+	</body>
+	<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7993870430763010" crossorigin="anonymous"></script>
+	<script src='https://reserve.alreflections.net/treateAlreflectionsBlogger.js' defer></script>
+	<script src='https://onetag.pages.dev/postLoader-V1.js' defer></script>
+</html>
