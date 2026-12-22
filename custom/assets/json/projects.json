@@ -581,5 +581,131 @@
 		"url": "https://company.alreflections.net/instant-pen/",
 		"category": "Products & Services",
 		"description": "A book promotion and distribution initiative helping authors and publishers increase visibility, reach readers, and build recognition through strategic media campaigns and multi-platform promotion."
+	},
+	{
+		"name": "Stylemate",
+		"url": "https://company.alreflections.net/stylemate",
+		"category": "Digital Infrastructure & Tech Solutions",
+		"description": "A lightweight CSS framework providing reusable styling utilities, responsive layouts, typography, spacing, colors, and other tools for building modern websites."
+	},
+	{
+		"name": "XPSMA",
+		"url": "https://company.alreflections.net/xpsma",
+		"category": "Digital Infrastructure & Tech Solutions",
+		"description": "A school management system designed to simplify school administration, organize student records, manage attendance, and coordinate everyday school operations."
+	},
+	{
+		"name": "Young Pioneer Magazine",
+		"url": "https://company.alreflections.net/young-pioneer-magazine",
+		"category": "Network & Ecosystem Blog Hubs",
+		"description": "A youth-focused digital magazine featuring young achievers, creative projects, leadership, innovation, education, culture, and ideas for national development."
+	},
+	{
+		"name": "AxisJobs",
+		"url": "https://company.alreflections.net/axisjobs",
+		"category": "Products & Services",
+		"description": "A career and job discovery platform connecting people with remote employment opportunities, freelance work, and career-related resources."
+	},
+	{
+		"name": "CommandBox",
+		"url": "https://company.alreflections.net/commandbox",
+		"category": "Digital Infrastructure & Tech Solutions",
+		"description": "A command-based programming toolkit that enables users to customize commands and build their own programming languages and personalized software environments."
+	},
+	{
+		"name": "Matrix Loop",
+		"url": "https://matrixloop.pages.dev/",
+		"category": "Community Initiatives & Learning Platforms",
+		"description": "A cybersecurity education and skills development initiative equipping learners with practical knowledge to understand, prevent, and respond to digital security threats responsibly."
+	},
+	{
+		"name": "Diamond Pixels",
+		"url": "https://diamondpixels.alreflections.net/",
+		"category": "Products & Services",
+		"description": "A creative design and visual communications service offering branding, graphic design, photography, videography, and other creative solutions for businesses and individuals."
+	},
+	{
+		"name": "Scholarjolt",
+		"url": "https://company.alreflections.net/rwanda/scholarjolt",
+		"category": "Products & Services",
+		"description": "An academic assistance platform providing guidance and practical support for academic writing, research papers, programming projects, and digital documents while encouraging independent understanding."
+	},
+	{
+		"name": "Alreflections Music",
+		"url": "https://company.alreflections.net/music",
+		"category": "Products & Services",
+		"description": "A music promotion and media campaign service helping artists increase visibility, reach audiences, strengthen engagement, and build recognition through multi-platform promotional campaigns."
+	},
+	{
+		"name": "Alreflections Media Network",
+		"url": "https://company.alreflections.net/media-network",
+		"category": "Products & Services",
+		"description": "A media and promotional network providing multi-platform visibility, content distribution, and marketing campaign opportunities across the Alreflections digital ecosystem."
+	},
+	{
+		"name": "Alreflections Horoscope",
+		"url": "https://company.alreflections.net/horoscope/",
+		"category": "Digital Infrastructure & Tech Solutions",
+		"description": "A web-based horoscope platform offering daily zodiac readings and numerical daily scores for users across all twelve zodiac signs."
+	},
+	{
+		"name": "NPOFusion",
+		"url": "https://company.alreflections.net/npofusion",
+		"category": "Products & Services",
+		"description": "A digital support initiative designed to help non-profit organizations strengthen their online presence, expand their reach, access digital services, and increase their organizational impact."
+	},
+	{
+		"name": "Financial Informer",
+		"url": "https://company.alreflections.net/africa/financial-informer",
+		"category": "Network & Ecosystem Blog Hubs",
+		"description": "A financial information and publishing platform sharing business, economic, investment, and financial-market news and insights."
+	},
+	{
+		"name": "Kinbook",
+		"url": "https://kinbook.alreflections.net/",
+		"category": "Products & Services",
+		"description": "An online book storefront providing access to educational, programming, business, and other digital reading materials."
+	},
+	{
+		"name": "Alreflections Books",
+		"url": "https://books.synergize.co/",
+		"category": "Products & Services",
+		"description": "A digital book discovery catalogue helping readers find free and affordable books across programming, business, education, and other subject areas."
+	},
+	{
+		"name": "Inventory Hubris",
+		"url": "https://camaraderie.alreflections.net/inventoryhubris",
+		"category": "Digital Infrastructure & Tech Solutions",
+		"description": "An inventory management solution designed to help businesses organize product records, track stock information, and manage inventory-related operations."
+	},
+	{
+		"name": "Umuhanda250",
+		"url": "https://umuhanda250.alreflections.net/",
+		"category": "Community Initiatives & Learning Platforms",
+		"description": "A road-code learning application designed to help users study road signs, traffic rules, and driving-related knowledge."
+	},
+	{
+		"name": "Alreflections Hosting",
+		"url": "https://hosting.alreflections.net/",
+		"category": "Digital Infrastructure & Tech Solutions",
+		"description": "A web hosting initiative offering free and premium hosting solutions to individuals, developers, businesses, and organizations seeking to establish an online presence."
+	},
+	{
+		"name": "Alreflections Bookings",
+		"url": "https://bookings.alreflections.net/",
+		"category": "Products & Services",
+		"description": "A travel and booking platform intended to help users discover and access travel-related booking opportunities and services."
+	},
+	{
+		"name": "Solvexa",
+		"url": "https://company.alreflections.net/solvexa",
+		"category": "Products & Services",
+		"description": "A retail and tourism initiative providing access to retail products and tourism services alongside community support opportunities."
+	},
+	{
+		"name": "Alreflections Express",
+		"url": "https://company.alreflections.net/express",
+		"category": "Products & Services",
+		"description": "A general marketplace initiative designed to connect customers with retail products and shopping opportunities across different product categories."
 	}
 ]
