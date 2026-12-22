@@ -61,7 +61,7 @@
 	},
 	{
 		"name": "Developers With Attitude (DWA)",
-		"url": "https://projects.synergize.co/",
+		"url": "https://company.alreflections.net/dwa",
 		"category": "Community Initiatives & Learning Platforms",
 		"description": "A developer community providing resources, bootcamps, hackathons, and growth opportunities."
 	},
@@ -118,12 +118,6 @@
 		"url": "https://alreflectionsia.blogspot.com/",
 		"category": "Network & Ecosystem Blog Hubs",
 		"description": "Educational branch focused on digital marketing, creation skills, and social monetization."
-	},
-	{
-		"name": "Alreflections Business",
-		"url": "https://alreflectionsbiz.blogspot.com/",
-		"category": "Network & Ecosystem Blog Hubs",
-		"description": "Insights, enterprise trends, and strategy advice for growing online businesses."
 	},
 	{
 		"name": "Alreflections Technologies",
@@ -563,5 +557,29 @@
 	{
 		"name": "Veritas Business Press",
 		"url": "https://veritasbusinesspress.synergize.co"
+	},
+	{
+		"name": "Camaraderie",
+		"url": "https://camaraderie.alreflections.net/",
+		"category": "Community Initiatives & Learning Platforms",
+		"description": "A growth-oriented community connecting creators, entrepreneurs, developers, and professionals through collaboration, knowledge sharing, learning resources, and opportunities."
+	},
+	{
+		"name": "Vigorsophic",
+		"url": "https://vigorsophic.alreflections.net/",
+		"category": "Products & Services",
+		"description": "An Alreflections business development initiative helping entrepreneurs and organizations establish business structures, improve productivity through technology, and build sustainable digital presence."
+	},
+	{
+		"name": "Formworker",
+		"url": "https://formworker.alreflections.net/",
+		"category": "Digital Infrastructure & Tech Solutions",
+		"description": "A form-processing platform enabling static websites to receive contact forms, registrations, bookings, feedback, and other submissions without requiring developers to build their own backend."
+	},
+	{
+		"name": "Instant Pen",
+		"url": "https://company.alreflections.net/instant-pen/",
+		"category": "Products & Services",
+		"description": "A book promotion and distribution initiative helping authors and publishers increase visibility, reach readers, and build recognition through strategic media campaigns and multi-platform promotion."
 	}
 ]
