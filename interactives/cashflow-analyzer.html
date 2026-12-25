@@ -1,0 +1,2041 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="artifact-type" content="narrative">
+		<meta name="design-style" content="briefing">
+		<title>Cashflow Analyzer by Alreflections | Three Scales of Leverage | Financial Architecture &amp; Digital Reflexes</title>
+		<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+		<script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+		<meta property="og:image" content="/assets/images/index-meta.png" />
+		<meta name="twitter:image" content="/assets/images/index-meta.png" />
+		<meta name="author" content="Mihigo ER Anaja" />
+		<meta name="description" content="Across personal discipline, financial structure, and enterprise technology, enduring wealth follows one rule: shifting from linear human effort to self-reinforcing systems and high-speed feedback loops.">
+		<link rel="canonical" href="https://company.alreflections.net/interactives/cashflow-analyzer.html" />
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "Organization",
+				"name": "Cashflow Analyzer by Alreflections",
+				"alternateName": "Cashflow Analyzer",
+				"url": "https://company.alreflections.net/interactives/cashflow-analyzer.html",
+				"logo": "https://www.alreflections.net/favicon.ico",
+				"description": "Across personal discipline, financial structure, and enterprise technology, enduring wealth follows one rule: shifting from linear human effort to self-reinforcing systems and high-speed feedback loops.",
+				"parentOrganization": {
+					"@type": "Organization",
+					"name": "Alreflections",
+					"url": "https://www.alreflections.net/"
+				},
+				"address": {
+					"@type": "PostalAddress",
+					"addressLocality": "Nairobi",
+					"addressCountry": "KE"
+				},
+				"contactPoint": {
+					"@type": "ContactPoint",
+					"telephone": "+250792548478",
+					"contactType": "customer service",
+					"email": "support@alreflections.net"
+				}
+			}
+		</script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* 1. Briefing style palette & surfaces */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+
+      /* Ink */
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      /* Rules & borders */
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+      --button-border: #c8c4b8;
+
+      /* Accents */
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --on-secondary: #ffffff;
+      --tertiary: #785008;
+      --tag-bg: #f5e6c4;
+      --error: #b42318;
+      --error-bg: #fef3f2;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Fonts */
+      --font-headline: 'Source Serif 4', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --badge-radius: 2px;
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.08em;
+
+      /* 3. Shared tokens */
+      --positive: #2b6e52;
+      --positive-bg: #ecf5f0;
+      --warning: #785008;
+      --focus: #1f4e5f;
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2.35rem, 1.4rem + 3.4vw, 4.1rem);
+      --headline-size: clamp(1.75rem, 1.25rem + 1.8vw, 2.5rem);
+      --subhead-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+      --body-size: clamp(1.02rem, 0.98rem + 0.2vw, 1.125rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2.5px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-2xl);
+      padding: var(--space-xl) var(--space-lg) var(--space-3xl);
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Dossier Bar (Briefing Treatment #1) */
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm) var(--space-md);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+    .dossier-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.6875rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--badge-radius);
+      display: inline-block;
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    /* Typography (Briefing Treatment #2) */
+    .title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--display-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.08;
+      color: var(--on-surface);
+      margin: 0;
+      max-width: 22ch;
+    }
+    h2.section-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--headline-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.12;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-sm) 0;
+      max-width: 30ch;
+    }
+    h3.module-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      letter-spacing: -0.015em;
+      line-height: 1.2;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-xs) 0;
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: clamp(1.08rem, 1rem + 0.35vw, 1.28rem);
+      line-height: 1.48;
+      color: var(--secondary);
+      margin: var(--space-md) 0 0 0;
+      max-width: 64ch;
+    }
+    .prose {
+      max-width: 65ch;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .prose + .prose {
+      margin-top: var(--space-md);
+    }
+    .prose-lead {
+      font-size: clamp(1.08rem, 1.02rem + 0.25vw, 1.2rem);
+      color: var(--on-surface);
+    }
+
+    /* Quick Jump Index (in-flow orientation bar, not tabs) */
+    .briefing-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-top: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: 1px solid var(--outline-variant);
+    }
+    .nav-anchor {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      text-decoration: none;
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 600;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .nav-anchor:hover {
+      background: var(--surface-container);
+      border-color: var(--outline);
+    }
+    .index-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      color: var(--secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Figure cards (Briefing Treatment #3) */
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .figure-card .value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-variant-numeric: lining-nums tabular-nums;
+      line-height: 1.08;
+    }
+
+    /* Warm stone aside / callout (Briefing Treatment #5) */
+    .aside-box {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-lg);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+    }
+
+    /* Tags / chips */
+    .tag {
+      display: inline-block;
+      background: var(--tag-bg);
+      color: var(--tertiary);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.5rem;
+      border-radius: var(--rounded);
+    }
+    .tag-positive {
+      background: var(--positive-bg);
+      color: var(--positive);
+    }
+    .tag-error {
+      background: var(--error-bg);
+      color: var(--error);
+    }
+
+    /* Grids */
+    .card-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr));
+      gap: var(--space-lg);
+      margin-top: var(--space-lg);
+    }
+    .split-editorial {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+      gap: var(--space-xl);
+      align-items: start;
+      margin-top: var(--space-lg);
+    }
+    .split-balanced {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    /* Pull quotes */
+    blockquote.editorial-quote {
+      margin: var(--space-lg) 0 0 0;
+      padding: var(--space-md) 0 var(--space-md) var(--space-lg);
+      border-left: 3px solid var(--primary-container);
+      font-family: var(--font-headline);
+      font-size: clamp(1.15rem, 1.05rem + 0.45vw, 1.4rem);
+      line-height: 1.38;
+      color: var(--on-surface);
+    }
+    blockquote.editorial-quote footer {
+      margin-top: var(--space-sm);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+    }
+
+    /* Buttons & Interactive Controls */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: 0.5rem var(--space-md);
+      border-radius: var(--rounded);
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--button-border);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .btn:hover {
+      background: var(--surface-container);
+    }
+    .btn.is-active,
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .btn-primary:hover {
+      background: var(--secondary);
+      border-color: var(--secondary);
+    }
+    .btn-gold {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--primary-container);
+    }
+
+    /* Inputs with always-visible labels */
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .control-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+    }
+    .control-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 116px;
+      gap: var(--space-sm);
+      align-items: end;
+    }
+    input[type="number"],
+    select {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      border: 1px solid var(--button-border);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: 0.9375rem;
+      font-variant-numeric: tabular-nums;
+      width: 100%;
+    }
+    input[type="range"] {
+      width: 100%;
+      min-height: 44px;
+      accent-color: var(--secondary);
+      cursor: pointer;
+    }
+
+    /* Pillar Selector (Section 01) */
+    .pillar-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(175px, 100%), 1fr));
+      gap: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+    .pillar-btn {
+      text-align: left;
+      justify-content: flex-start;
+      padding: var(--space-sm) var(--space-md);
+      min-height: 52px;
+      line-height: 1.25;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+    }
+    .pillar-btn .pillar-code {
+      font-family: var(--font-label);
+      font-size: 0.7rem;
+      letter-spacing: 0.07em;
+      color: var(--secondary);
+      text-transform: uppercase;
+    }
+    .pillar-btn.is-active .pillar-code {
+      color: var(--primary-container);
+    }
+
+    /* KPI Strip inside interactive modules */
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+      gap: var(--space-md);
+      margin: var(--space-lg) 0;
+    }
+    .kpi-tile {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      border-top: 2px solid var(--outline-variant);
+    }
+    .kpi-tile.is-focal {
+      border-top-color: var(--secondary);
+      background: var(--surface-container-low);
+      border-right: var(--card-border);
+      border-bottom: var(--card-border);
+      border-left: var(--card-border);
+    }
+    .kpi-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .kpi-val {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: clamp(1.45rem, 1.2rem + 0.8vw, 1.95rem);
+      font-variant-numeric: lining-nums tabular-nums;
+      color: var(--on-surface);
+      margin-top: var(--space-xs);
+    }
+    .kpi-sub {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      margin-top: 2px;
+    }
+
+    /* Chart containers */
+    .chart-wrap {
+      position: relative;
+      width: 100%;
+      min-height: 300px;
+      height: 320px;
+    }
+
+    /* CASHFLOW Quadrant 2x2 Matrix */
+    .quadrant-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-sm);
+    }
+    .quad-tile {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: space-between;
+      min-height: 132px;
+      padding: var(--space-md);
+      border: 1.5px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      cursor: pointer;
+      text-align: left;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .quad-tile:hover {
+      border-color: var(--secondary);
+      background: var(--surface-container);
+    }
+    .quad-tile.is-active {
+      background: var(--secondary);
+      border-color: var(--secondary);
+      color: var(--on-secondary);
+      box-shadow: inset 0 0 0 1px var(--secondary);
+    }
+    .quad-letter {
+      font-family: var(--font-headline);
+      font-size: 2.25rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+    .quad-tile.is-active .quad-side-tag {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .quad-name {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-top: var(--space-xs);
+    }
+    .quad-tagline {
+      font-size: 0.8125rem;
+      opacity: 0.85;
+    }
+
+    /* Cashflow pipeline bar */
+    .flow-pipeline {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-xs);
+      margin: var(--space-md) 0;
+    }
+    .flow-node {
+      font-family: var(--font-label);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      padding: 0.35rem 0.65rem;
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container);
+    }
+    .flow-node.is-tax {
+      background: var(--error-bg);
+      color: var(--error);
+      border-color: var(--error);
+    }
+    .flow-node.is-shield {
+      background: var(--positive-bg);
+      color: var(--positive);
+      border-color: var(--positive);
+    }
+
+    /* Balance Sheet Mirror */
+    .ledger-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+    .ledger-box {
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      background: var(--surface-container-low);
+    }
+    .ledger-header {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding-bottom: var(--space-xs);
+      border-bottom: var(--section-rule);
+      margin-bottom: var(--space-sm);
+      display: flex;
+      justify-content: space-between;
+    }
+    .ledger-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-sm);
+    }
+    .ledger-col-title {
+      font-family: var(--font-label);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xs);
+    }
+    .ledger-item {
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      font-size: 0.875rem;
+      font-weight: 600;
+      margin-bottom: var(--space-xs);
+    }
+    .ledger-item.is-asset {
+      background: var(--positive-bg);
+      color: var(--positive);
+    }
+    .ledger-item.is-liability {
+      background: var(--error-bg);
+      color: var(--error);
+    }
+    .ledger-item.is-empty {
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+      font-weight: 400;
+      font-style: italic;
+    }
+
+    /* Digital Nervous System Case Selector (Section 03) */
+    .case-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .case-btn {
+      justify-content: flex-start;
+      text-align: left;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: var(--space-sm) var(--space-md);
+    }
+    .case-sector {
+      font-family: var(--font-label);
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--secondary);
+    }
+    .case-btn.is-active .case-sector {
+      color: var(--primary-container);
+    }
+
+    .before-after-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+    .state-panel {
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--card-border);
+      background: var(--surface-container);
+      transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+    }
+    .state-panel.is-highlighted-paper {
+      background: var(--surface-container-low);
+      border-color: var(--error);
+      box-shadow: inset 3px 0 0 var(--error);
+    }
+    .state-panel.is-highlighted-digital {
+      background: var(--surface-container-low);
+      border-color: var(--positive);
+      box-shadow: inset 3px 0 0 var(--positive);
+    }
+
+    /* Tables (Briefing style) */
+    .table-scroll {
+      overflow-x: auto;
+      margin-top: var(--space-md);
+    }
+    table.briefing-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface-container-low);
+      font-size: 0.9375rem;
+    }
+    table.briefing-table thead th {
+      text-align: left;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface);
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: var(--section-rule);
+      background: var(--surface-container);
+    }
+    table.briefing-table tbody td {
+      padding: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: top;
+    }
+    table.briefing-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Container queries for adaptive cards */
+    .card-wrapper { container-type: inline-size; }
+    @container (max-width: 520px) {
+      .ledger-grid,
+      .before-after-grid,
+      .quadrant-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Scroll reveal */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+    }
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive page-level shifts */
+    @media (max-width: 820px) {
+      .split-editorial,
+      .split-balanced {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md) var(--space-md) var(--space-2xl);
+        gap: var(--space-xl);
+      }
+      .figure-card {
+        padding: var(--space-md);
+      }
+      .control-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal-section {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+
+    <!-- OPENING BRIEFING HEADER -->
+    <header>
+      <div class="dossier-bar">
+        <span class="dossier-pill">Cashflow Analyzer by Alreflections</span>
+        <span class="dossier-meta">Personal Philosophy &middot; Financial Architecture &middot; Enterprise Reflexes</span>
+      </div>
+      <h1 class="title">Three Scales of Leverage</h1>
+      <p class="standfirst">
+        Across personal discipline, financial structure, and enterprise technology, enduring wealth follows one rule: shifting from linear human effort to self-reinforcing systems and high-speed feedback loops.
+      </p>
+
+      <nav class="briefing-nav" aria-label="Dossier sections">
+        <a class="nav-anchor" href="#part-01"><span class="index-num">01</span> Personal Engine</a>
+        <a class="nav-anchor" href="#part-02"><span class="index-num">02</span> Quadrant &amp; Balance Sheet</a>
+        <a class="nav-anchor" href="#part-03"><span class="index-num">03</span> Digital Nervous System</a>
+        <a class="nav-anchor" href="#part-04"><span class="index-num">04</span> Cross-Source Matrix</a>
+      </nav>
+
+      <div class="card-grid-3">
+        <article class="figure-card">
+          <div class="dossier-meta"><span class="index-num">01</span> &middot; Jim Rohn</div>
+          <h3 class="module-title" style="margin-top: var(--space-xs);">Personal Value &amp; Capital</h3>
+          <p class="prose" style="font-size: 0.9375rem;">
+            Income follows personal development, not wishful thinking. Allocate every dollar before spending so capital compounds from one bottle of soap to two.
+          </p>
+        </article>
+        <article class="figure-card">
+          <div class="dossier-meta"><span class="index-num">02</span> &middot; Robert Kiyosaki</div>
+          <h3 class="module-title" style="margin-top: var(--space-xs);">Systems &amp; Asset Ownership</h3>
+          <p class="prose" style="font-size: 0.9375rem;">
+            Employees and solo specialists trade hours for taxed pay. Business owners and investors build systems and good debt that others pay for.
+          </p>
+        </article>
+        <article class="figure-card">
+          <div class="dossier-meta"><span class="index-num">03</span> &middot; Bill Gates</div>
+          <h3 class="module-title" style="margin-top: var(--space-xs);">Business at Thought Speed</h3>
+          <p class="prose" style="font-size: 0.9375rem;">
+            An organization thrives when digital data flows straight to middle managers and product teams—turning unhappy customers into instant product upgrades.
+          </p>
+        </article>
+      </div>
+    </header>
+
+    <!-- PART 01: JIM ROHN -->
+    <section id="part-01" class="reveal-section">
+      <div class="dossier-bar">
+        <span class="dossier-pill">Part 01</span>
+        <span class="dossier-meta">7 Strategies for Wealth &amp; Happiness &middot; Jim Rohn</span>
+      </div>
+      <h2 class="section-title">Personal philosophy precedes capital: you cannot keep what you haven’t grown into</h2>
+
+      <div class="split-editorial">
+        <div>
+          <p class="prose prose-lead">
+            Before systems or investments can compound, the individual operating them must change. Jim Rohn traced his own awakening to an embarrassing afternoon: a college-educated, employed father who had to lie to a Girl Scout at his door because he didn’t have two dollars to his name.
+          </p>
+          <p class="prose">
+            Under the mentorship of Earl Shoaff, Rohn learned why two people working for the same company, selling the same product, with identical backgrounds can earn $2,000 a month and $4,000 a month respectively. The difference isn’t luck or easier seasons—it is personal value. As Shoaff told him during a sales slump: <em>&ldquo;Don’t wish it were easier, wish you were better. Don’t wish for fewer problems, wish for more skills.&rdquo;</em>
+          </p>
+          <p class="prose">
+            Rohn’s framework separates <strong>majors from minors</strong>. Setting a goal merely to &ldquo;scrape up enough money to pay these lousy bills&rdquo; drains resolve. Well-defined goals—chiseled with specificity (how high, how much, when, what color) and held with faith—pull daily behavior into alignment. In sales, time spent <em>on the way to</em> a prospect is minor time; only time spent <em>with</em> a prospect is major time.
+          </p>
+        </div>
+
+        <aside class="aside-box">
+          <div class="dossier-meta" style="margin-bottom: var(--space-xs);">Mentor’s Warning</div>
+          <blockquote class="editorial-quote" style="margin-top: 0;">
+            &ldquo;If someone hands you a million dollars, you’d better hurry up and become a millionaire.&rdquo;
+            <footer>Earl Shoaff, via Jim Rohn</footer>
+          </blockquote>
+          <p class="prose" style="font-size: 0.9rem; margin-top: var(--space-md);">
+            Rohn observed that dividing all the money in the world equally would soon return it to the same pockets—because wealth without personal development evaporates.
+          </p>
+        </aside>
+      </div>
+
+      <!-- INTERACTIVE 1A: 7 STRATEGIES EXPLORER -->
+      <div class="figure-card card-wrapper" style="margin-top: var(--space-xl);">
+        <div class="dossier-meta" style="margin-bottom: var(--space-xs);">Interactive Framework &middot; Select a Pillar</div>
+        <h3 class="module-title">Inside the Seven Strategies: Drift vs. Deliberate Practice</h3>
+        <p class="prose" style="font-size: 0.9375rem; margin-bottom: var(--space-md);">
+          Select any of Rohn’s foundational disciplines below to inspect the core mechanism and the behavioral shift it demands.
+        </p>
+
+        <div class="pillar-list" id="pillar-buttons" role="group" aria-label="Seven Strategies pillars"></div>
+
+        <div class="split-balanced" style="padding-top: var(--space-md); border-top: 1px solid var(--outline-variant);">
+          <div>
+            <span class="tag" id="pillar-tag">Pillar 01</span>
+            <h4 id="pillar-title" style="font-family: var(--font-headline); font-size: 1.35rem; margin: var(--space-xs) 0;"></h4>
+            <p class="prose" id="pillar-summary" style="font-size: 0.95rem;"></p>
+          </div>
+          <div class="before-after-grid" style="margin-top: 0;">
+            <div class="state-panel is-highlighted-paper">
+              <div class="dossier-meta" style="color: var(--error);">Unexamined Drift</div>
+              <p id="pillar-drift" style="margin: var(--space-xs) 0 0 0; font-size: 0.9rem;"></p>
+            </div>
+            <div class="state-panel is-highlighted-digital">
+              <div class="dossier-meta" style="color: var(--positive);">Disciplined Action</div>
+              <p id="pillar-practice" style="margin: var(--space-xs) 0 0 0; font-size: 0.9rem;"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE 1B: JOHNNY'S CAPITAL ALLOCATION LAB -->
+      <div class="figure-card card-wrapper" style="margin-top: var(--space-xl);">
+        <div class="dossier-meta" style="margin-bottom: var(--space-xs);">Interactive Model &middot; Capital Discipline</div>
+        <h3 class="module-title">Johnny’s $1.00 Profit Lesson: Why 10¢ Separates Broke from Wealthy</h3>
+        <p class="prose" style="font-size: 0.9375rem;">
+          In Rohn’s parable, spending the entire dollar of profit guarantees ending up broke and unhappy. Instead, before spending on living expenses, every dollar must fund taxes, charity (10%—easier to practice on a dime than on $100,000 out of a million), and <strong>capital investment (10%+)</strong> so you can eventually buy two bottles of soap instead of one. Test how capital allocation compounds over 10 years.
+        </p>
+
+        <div class="btn-row" style="margin: var(--space-md) 0;">
+          <button type="button" class="btn" onclick="applyRohnPreset(1, 10, 10)">Johnny’s $1.00 Lesson</button>
+          <button type="button" class="btn" onclick="applyRohnPreset(4000, 10, 10)">$4,000/mo Earner (10% Capital)</button>
+          <button type="button" class="btn" onclick="applyRohnPreset(4000, 10, 20)">$4,000/mo Earner (20% Capital)</button>
+        </div>
+
+        <div class="split-balanced">
+          <div style="display: flex; flex-direction: column; gap: var(--space-md);">
+            <div class="control-group">
+              <label class="control-label" for="rohn-income-num">
+                <span>Monthly After-Tax Profit / Income ($)</span>
+              </label>
+              <div class="control-row">
+                <input type="range" id="rohn-income-slider" min="1" max="15000" step="1" value="4000" oninput="syncRohnIncomeFromSlider(this.value)">
+                <input type="number" id="rohn-income-num" min="1" max="100000" step="1" value="4000" oninput="syncRohnIncomeFromNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-label" for="rohn-charity-num">
+                <span>Charity &amp; Giving (%)</span>
+                <span id="rohn-charity-dollars" class="index-num"></span>
+              </label>
+              <div class="control-row">
+                <input type="range" id="rohn-charity-slider" min="0" max="25" step="1" value="10" oninput="syncRohnCharityFromSlider(this.value)">
+                <input type="number" id="rohn-charity-num" min="0" max="50" step="1" value="10" oninput="syncRohnCharityFromNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-label" for="rohn-capital-num">
+                <span>Capital Investment (%) — &ldquo;Buy Two Bottles&rdquo;</span>
+                <span id="rohn-capital-dollars" class="index-num"></span>
+              </label>
+              <div class="control-row">
+                <input type="range" id="rohn-capital-slider" min="0" max="40" step="1" value="10" oninput="syncRohnCapitalFromSlider(this.value)">
+                <input type="number" id="rohn-capital-num" min="0" max="70" step="1" value="10" oninput="syncRohnCapitalFromNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-label" for="rohn-return-num">
+                <span>Annual Capital Reinvestment Return (%)</span>
+              </label>
+              <div class="control-row">
+                <input type="range" id="rohn-return-slider" min="2" max="15" step="0.5" value="8" oninput="syncRohnReturnFromSlider(this.value)">
+                <input type="number" id="rohn-return-num" min="0" max="30" step="0.5" value="8" oninput="syncRohnReturnFromNumber(this.value)">
+              </div>
+            </div>
+
+            <div id="rohn-validation-msg" class="dossier-meta" style="color: var(--error); min-height: 1.2em;"></div>
+          </div>
+
+          <div>
+            <div class="kpi-strip" style="margin-top: 0;">
+              <div class="kpi-tile is-focal">
+                <div class="kpi-label">10-Year Capital Pool</div>
+                <div class="kpi-val" id="rohn-kpi-pool">$73,178</div>
+                <div class="kpi-sub" id="rohn-kpi-contrib">vs. $0 if 100% spent</div>
+              </div>
+              <div class="kpi-tile">
+                <div class="kpi-label">Remaining Living Budget</div>
+                <div class="kpi-val" id="rohn-kpi-living">$3,200</div>
+                <div class="kpi-sub" id="rohn-kpi-living-pct">80% of after-tax profit</div>
+              </div>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="rohn-chart" aria-label="10-Year Capital Accumulation Chart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 02: ROBERT KIYOSAKI -->
+    <section id="part-02" class="reveal-section">
+      <div class="dossier-bar">
+        <span class="dossier-pill">Part 02</span>
+        <span class="dossier-meta">Rich Dad’s CASHFLOW Quadrant &middot; Robert Kiyosaki</span>
+      </div>
+      <h2 class="section-title">Structural leverage: an S owns a job, while a B owns a system</h2>
+
+      <div class="split-editorial">
+        <div>
+          <p class="prose prose-lead">
+            Personal discipline fills the reservoir, but financial architecture determines whether your income stops the day you stop working. Robert Kiyosaki contrasts the Industrial-Age promise—get a government or corporate job with a guaranteed defined-benefit pension—with the Information-Age shift to self-funded retirement.
+          </p>
+          <p class="prose">
+            His educated father was word-literate but financially blind: every pay raise pushed him into a higher tax bracket, prompting his banker and accountant to advise buying a bigger house to write off interest. The result was higher taxes, higher debt, and less time with his family. True financial security lives on the right side of the CASHFLOW Quadrant (<strong>B</strong> and <strong>I</strong>), where systems and assets work independently of your daily presence.
+          </p>
+          <p class="prose">
+            Kiyosaki stresses two emotional hurdles before crossing quadrants: separating <strong>facts from opinions</strong> (<em>&ldquo;your house is an asset&rdquo;</em> or <em>&ldquo;it takes money to make money&rdquo;</em> are opinions, not financial statements) and staying <strong>neutral to winning and losing</strong>—taking steady <em>baby steps</em> out of debt rather than letting fear or greed dictate decisions.
+          </p>
+        </div>
+
+        <aside class="aside-box">
+          <div class="dossier-meta" style="margin-bottom: var(--space-xs);">From Homeless to Free (1985–1994)</div>
+          <p class="prose" style="font-size: 0.925rem;">
+            Kiyosaki notes that he and Kim went from homeless and in debt in 1985, to rich in 1989, to financially free by 1994—without starting capital or relying on calculus, trigonometry, or French from college. What mattered was learning to build a business system, overcome rejection (four years selling copiers at Xerox), and lead people.
+          </p>
+        </aside>
+      </div>
+
+      <!-- INTERACTIVE 2A: CASHFLOW QUADRANT EXPLORER -->
+      <div class="figure-card card-wrapper" style="margin-top: var(--space-xl);">
+        <div class="dossier-meta" style="margin-bottom: var(--space-xs);">Interactive Diagram &middot; Click Any Quadrant</div>
+        <h3 class="module-title">The CASHFLOW Quadrant: Time-Traders vs. System-Owners</h3>
+        <p class="prose" style="font-size: 0.9375rem; margin-bottom: var(--space-md);">
+          Explore how each quadrant generates income, handles taxes, and responds when you step away for a month.
+        </p>
+
+        <div class="split-balanced">
+          <div class="quadrant-grid" role="group" aria-label="CASHFLOW Quadrants">
+            <button type="button" class="quad-tile" id="quad-btn-E" onclick="selectQuadrant('E')">
+              <div style="display:flex; justify-content:space-between; width:100%; align-items:center;">
+                <span class="quad-letter">E</span>
+                <span class="tag quad-side-tag">Left Side</span>
+              </div>
+              <div>
+                <div class="quad-name">Employee</div>
+                <div class="quad-tagline">Trades time for a job</div>
+              </div>
+            </button>
+            <button type="button" class="quad-tile is-active" id="quad-btn-B" onclick="selectQuadrant('B')">
+              <div style="display:flex; justify-content:space-between; width:100%; align-items:center;">
+                <span class="quad-letter">B</span>
+                <span class="tag quad-side-tag">Right Side</span>
+              </div>
+              <div>
+                <div class="quad-name">Business Owner</div>
+                <div class="quad-tagline">Owns a system + leaders</div>
+              </div>
+            </button>
+            <button type="button" class="quad-tile" id="quad-btn-S" onclick="selectQuadrant('S')">
+              <div style="display:flex; justify-content:space-between; width:100%; align-items:center;">
+                <span class="quad-letter">S</span>
+                <span class="tag quad-side-tag">Left Side</span>
+              </div>
+              <div>
+                <div class="quad-name">Self-Employed</div>
+                <div class="quad-tagline">Is the system (e.g., dentist)</div>
+              </div>
+            </button>
+            <button type="button" class="quad-tile" id="quad-btn-I" onclick="selectQuadrant('I')">
+              <div style="display:flex; justify-content:space-between; width:100%; align-items:center;">
+                <span class="quad-letter">I</span>
+                <span class="tag quad-side-tag">Right Side</span>
+              </div>
+              <div>
+                <div class="quad-name">Investor</div>
+                <div class="quad-tagline">Money works via B’s &amp; assets</div>
+              </div>
+            </button>
+          </div>
+
+          <div id="quad-detail-panel">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:var(--space-xs);">
+              <span class="tag" id="quad-side-label">Right Side &middot; System Leverage</span>
+              <span class="dossier-meta" id="quad-vacation-label">Vacation Test: Income Continues</span>
+            </div>
+            <h4 id="quad-detail-title" style="font-family: var(--font-headline); font-size: 1.4rem; margin: var(--space-xs) 0;"></h4>
+            <p class="prose" id="quad-detail-desc" style="font-size: 0.9375rem;"></p>
+
+            <div class="dossier-meta" style="margin-top: var(--space-md);">Tax &amp; Cash-Flow Sequence</div>
+            <div class="flow-pipeline" id="quad-flow-pipeline"></div>
+
+            <div class="aside-box" style="margin-top: var(--space-md); padding: var(--space-md);">
+              <div class="dossier-meta" style="margin-bottom: 4px;">Critical Leverage Lesson</div>
+              <p id="quad-detail-lesson" style="margin: 0; font-size: 0.9rem;"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE 2B: TWO SETS OF BOOKS BALANCE SHEET MIRROR -->
+      <div class="figure-card card-wrapper" style="margin-top: var(--space-xl);">
+        <div class="dossier-meta" style="margin-bottom: var(--space-xs);">Interactive Accounting &middot; Who Is Indebted to Whom?</div>
+        <h3 class="module-title">Two-Sets-of-Books Mirror: Good Debt vs. Bad Debt</h3>
+        <p class="prose" style="font-size: 0.9375rem;">
+          Kiyosaki reminds us: for every personal liability—a mortgage, car loan, school loan, or credit card—you are an employee of the lender. Compare how a $2,200/month loan behaves when <em>you</em> pay it with your labor versus when a <em>tenant</em> pays it on a rental asset.
+        </p>
+
+        <div class="btn-row" style="margin: var(--space-md) 0;">
+          <button type="button" class="btn is-active" id="debt-btn-bad" onclick="setDebtMode('bad')">Bad Debt: Personal Home / Lifestyle Loan</button>
+          <button type="button" class="btn" id="debt-btn-good" onclick="setDebtMode('good')">Good Debt: Tenant-Funded Rental Property</button>
+        </div>
+
+        <div class="ledger-grid">
+          <div class="ledger-box">
+            <div class="ledger-header">
+              <span>Your Balance Sheet</span>
+              <span id="debt-your-badge" class="tag tag-error">Net Outflow</span>
+            </div>
+            <div class="ledger-split">
+              <div>
+                <div class="ledger-col-title">Assets (Cash In)</div>
+                <div id="debt-your-assets"></div>
+              </div>
+              <div>
+                <div class="ledger-col-title">Liabilities (Cash Out)</div>
+                <div id="debt-your-liabilities"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ledger-box">
+            <div class="ledger-header">
+              <span>Bank’s Balance Sheet</span>
+              <span class="tag tag-positive">Bank’s Asset</span>
+            </div>
+            <div class="ledger-split">
+              <div>
+                <div class="ledger-col-title">Assets (Cash In)</div>
+                <div id="debt-bank-assets"></div>
+              </div>
+              <div>
+                <div class="ledger-col-title">Liabilities</div>
+                <div class="ledger-item is-empty">Customer deposits</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="aside-box" style="margin-top: var(--space-md); padding: var(--space-md);">
+          <p id="debt-explanation" style="margin: 0; font-size: 0.9375rem;"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 03: BILL GATES -->
+    <section id="part-03" class="reveal-section">
+      <div class="dossier-bar">
+        <span class="dossier-pill">Part 03</span>
+        <span class="dossier-meta">Business @ the Speed of Thought &middot; Bill Gates</span>
+      </div>
+      <h2 class="section-title">Organizational reflexes: turning customer pain and operational data into instant action</h2>
+
+      <div class="split-editorial">
+        <div>
+          <p class="prose prose-lead">
+            Once you own a business system (Kiyosaki’s <strong>B</strong> quadrant), what prevents it from ossifying into slow bureaucracy? Bill Gates’s answer is a <strong>Digital Nervous System</strong>—digital infrastructure that moves information across an organization as naturally as thought in a human being.
+          </p>
+          <p class="prose">
+            Paper systems trap knowledge at the top or bury it in overnight batch reports. Gates argues companies should stop protecting financial data from employees and instead teach middle managers and front-line workers to analyze exceptions immediately. At Microsoft, <em>MS Sales</em> paired revenue by postal code with census and PC density data so teams could test hypotheses without shuffling paper.
+          </p>
+          <p class="prose">
+            Most crucially, a digital nervous system transforms how an enterprise treats failure. <em>&ldquo;Your most unhappy customers are your greatest source of learning.&rdquo;</em> Rather than hiding bad news, digital routing pushes customer complaints directly to product developers—turning customer support from an add-on cost center into the engine of R&amp;D.
+          </p>
+        </div>
+
+        <aside class="aside-box">
+          <div class="dossier-meta" style="margin-bottom: var(--space-xs);">Law of Process Simplification</div>
+          <blockquote class="editorial-quote" style="margin-top: 0;">
+            &ldquo;A lousy process will consume ten times as many hours as the work itself requires. Complexity is the death of all reengineering projects.&rdquo;
+            <footer>Bill Gates</footer>
+          </blockquote>
+          <p class="prose" style="font-size: 0.9rem; margin-top: var(--space-md);">
+            Simplify first—least employees engaged in the least handoffs—then let digital tools accelerate the remaining real work.
+          </p>
+        </aside>
+      </div>
+
+      <!-- INTERACTIVE 3A: CASE MATRIX (PAPER LATENCY VS DIGITAL REFLEX) -->
+      <div class="figure-card card-wrapper" style="margin-top: var(--space-xl);">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:var(--space-md); margin-bottom: var(--space-md);">
+          <div>
+            <div class="dossier-meta" style="margin-bottom: var(--space-xs);">Interactive Case Explorer &middot; 8 Documented Transformations</div>
+            <h3 class="module-title" style="margin-bottom: 0;">Paper Latency vs. Digital Business Reflexes</h3>
+          </div>
+          <div class="btn-row" role="group" aria-label="View mode toggle">
+            <button type="button" class="btn" id="mode-btn-paper" onclick="setReflexMode('paper')">Focus: Legacy Friction</button>
+            <button type="button" class="btn is-active" id="mode-btn-digital" onclick="setReflexMode('digital')">Focus: Digital Reflex</button>
+          </div>
+        </div>
+
+        <div class="case-grid" id="case-buttons" role="group" aria-label="Company case studies"></div>
+
+        <div style="padding-top: var(--space-md); border-top: 1px solid var(--outline-variant);">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:var(--space-sm);">
+            <div>
+              <span class="tag" id="case-sector-tag">Retail</span>
+              <h4 id="case-company-title" style="font-family: var(--font-headline); font-size: 1.4rem; margin: var(--space-xs) 0 0 0;"></h4>
+            </div>
+            <div class="kpi-tile" style="padding: var(--space-sm) var(--space-md); margin: 0;">
+              <div class="kpi-label">Key Metric / Mechanism</div>
+              <div id="case-metric" style="font-family: var(--font-label); font-weight: 600; font-size: 0.95rem; color: var(--secondary);"></div>
+            </div>
+          </div>
+
+          <div class="before-after-grid">
+            <div class="state-panel" id="case-paper-panel">
+              <div class="dossier-meta" style="color: var(--error);">Before &middot; Paper / Batch / Siloed</div>
+              <p id="case-before-text" style="margin: var(--space-xs) 0 0 0; font-size: 0.9375rem;"></p>
+            </div>
+            <div class="state-panel is-highlighted-digital" id="case-digital-panel">
+              <div class="dossier-meta" style="color: var(--positive);">After &middot; Digital Nervous System</div>
+              <p id="case-after-text" style="margin: var(--space-xs) 0 0 0; font-size: 0.9375rem;"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE 3B: ORGANIZATIONAL REFLEX DIAGNOSTIC -->
+      <div class="figure-card card-wrapper" style="margin-top: var(--space-xl);">
+        <div class="dossier-meta" style="margin-bottom: var(--space-xs);">Interactive Scorecard &middot; Gates’s CEO Checklist</div>
+        <h3 class="module-title">Diagnose Your Organization’s Digital Nervous System</h3>
+        <p class="prose" style="font-size: 0.9375rem; margin-bottom: var(--space-md);">
+          Score an organization from 1 (paper-bound silo) to 5 (adaptive learning organism) across the five reflex dimensions emphasized in <em>Business @ the Speed of Thought</em>.
+        </p>
+
+        <div class="split-balanced">
+          <div style="display: flex; flex-direction: column; gap: var(--space-sm);">
+            <div class="control-group">
+              <label class="control-label" for="diag-badnews">
+                <span>1. Bad News &amp; Complaint Routing</span>
+                <span id="diag-val-badnews" class="index-num">4 / 5</span>
+              </label>
+              <input type="range" id="diag-badnews" min="1" max="5" step="1" value="4" oninput="updateDiagnostic()">
+            </div>
+
+            <div class="control-group">
+              <label class="control-label" for="diag-managers">
+                <span>2. Middle-Manager Granular Data Access</span>
+                <span id="diag-val-managers" class="index-num">3 / 5</span>
+              </label>
+              <input type="range" id="diag-managers" min="1" max="5" step="1" value="3" oninput="updateDiagnostic()">
+            </div>
+
+            <div class="control-group">
+              <label class="control-label" for="diag-process">
+                <span>3. Paper-to-Digital Process Simplification</span>
+                <span id="diag-val-process" class="index-num">4 / 5</span>
+              </label>
+              <input type="range" id="diag-process" min="1" max="5" step="1" value="4" oninput="updateDiagnostic()">
+            </div>
+
+            <div class="control-group">
+              <label class="control-label" for="diag-frontline">
+                <span>4. Front-Line Empowerment (Promus Standard)</span>
+                <span id="diag-val-frontline" class="index-num">3 / 5</span>
+              </label>
+              <input type="range" id="diag-frontline" min="1" max="5" step="1" value="3" oninput="updateDiagnostic()">
+            </div>
+
+            <div class="control-group">
+              <label class="control-label" for="diag-cio">
+                <span>5. IT Aligned as Strategic Resource (CIO in Loop)</span>
+                <span id="diag-val-cio" class="index-num">4 / 5</span>
+              </label>
+              <input type="range" id="diag-cio" min="1" max="5" step="1" value="4" oninput="updateDiagnostic()">
+            </div>
+
+            <div class="aside-box" style="margin-top: var(--space-xs); padding: var(--space-md);">
+              <div style="display:flex; justify-content:space-between; align-items:baseline;">
+                <span class="dossier-meta">Reflex Readiness Score</span>
+                <span id="diag-total-score" style="font-family: var(--font-headline); font-size: 1.5rem; font-weight: 600; color: var(--secondary);">18 / 25</span>
+              </div>
+              <p id="diag-readout" style="margin: var(--space-xs) 0 0 0; font-size: 0.9rem;"></p>
+            </div>
+          </div>
+
+          <div class="chart-wrap" style="min-height: 320px; height: 340px;">
+            <canvas id="diag-chart" aria-label="Digital Nervous System Diagnostic Radar Chart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 04: CROSS-SOURCE SYNTHESIS -->
+    <section id="part-04" class="reveal-section">
+      <div class="dossier-bar">
+        <span class="dossier-pill">Part 04</span>
+        <span class="dossier-meta">Integrated Architecture &middot; Comparative Matrix</span>
+      </div>
+      <h2 class="section-title">How the three philosophies interlock across a career and an enterprise</h2>
+      <p class="prose prose-lead">
+        Read in isolation, each book addresses a single tier. Read together, they form a continuous operating stack: Rohn builds the disciplined person capable of holding capital; Kiyosaki structures that capital into systems and cash-flowing assets; Gates equips those systems with a digital nervous system that keeps them adaptive.
+      </p>
+
+      <div class="figure-card table-scroll">
+        <table class="briefing-table">
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>01 &middot; Jim Rohn (Personal)</th>
+              <th>02 &middot; Robert Kiyosaki (Structure)</th>
+              <th>03 &middot; Bill Gates (Enterprise)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Primary Unit of Leverage</strong></td>
+              <td>Personal skill, chiseled goals, and the 10% capital reinvestment habit.</td>
+              <td>Business systems (<strong>B</strong>) and cash-flowing assets (<strong>I</strong>) that work without you.</td>
+              <td>A Digital Nervous System linking empowered knowledge workers to real-time exceptions.</td>
+            </tr>
+            <tr>
+              <td><strong>Core Trap to Avoid</strong></td>
+              <td>Spending 100% of every dollar; spending major time on minor &ldquo;on-the-way&rdquo; tasks.</td>
+              <td>Trading taxed hours (<strong>E</strong>/<strong>S</strong>) while accumulating bad debt that sits as a bank’s asset.</td>
+              <td>Hiding bad news, running paper handoffs, and treating IT as a mere cost center.</td>
+            </tr>
+            <tr>
+              <td><strong>Response to Hardship</strong></td>
+              <td>Use &ldquo;winter&rdquo; for personal development; wish for more skills, not fewer problems.</td>
+              <td>Expect disappointment calmly; take steady baby steps; separate facts from opinions.</td>
+              <td>Create urgency around inflection points; embrace unhappy customers as free R&amp;D.</td>
+            </tr>
+            <tr>
+              <td><strong>Ultimate Goal</strong></td>
+              <td>Financial independence paired with lifestyle—<em>style over amount</em>—and resolve (&ldquo;I will&rdquo;).</td>
+              <td>Freedom of time and capital through asset-backed cash flow on the right side of the quadrant.</td>
+              <td>An adaptive learning organism whose corporate reflexes outpace competitors’ cycle times.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <footer class="aside-box" style="margin-top: var(--space-xl);">
+        <div class="dossier-meta" style="margin-bottom: var(--space-xs);">Sources &amp; Grounding</div>
+        <p class="prose" style="font-size: 0.875rem; color: var(--on-surface-variant); max-width: 75ch;">
+          All principles, parables, and enterprise examples in this synthesis are drawn directly from the provided source excerpts:
+          <em>7 Strategies for Wealth &amp; Happiness</em> (Jim Rohn),
+          <em>Rich Dad’s CASHFLOW Quadrant</em> (Robert Kiyosaki),
+          <em>Business @ the Speed of Thought</em> (Bill Gates), and
+          <em>Basics of Business &amp; Management</em>.
+          Interactive models use illustrative baseline values (such as Johnny’s $1.00 soap profit and $4,000/month earner comparison) to demonstrate the mechanics described in the texts.
+        </p>
+      </footer>
+    </section>
+
+  </main>
+
+  <script>
+    // Read CSS tokens dynamically so zero raw hex codes appear in JS
+    function getCssToken(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    const COLORS = {
+      primary: getCssToken('--primary'),
+      secondary: getCssToken('--secondary'),
+      gold: getCssToken('--data-2'),
+      pine: getCssToken('--data-3'),
+      brick: getCssToken('--data-4'),
+      context: getCssToken('--data-context'),
+      outlineVariant: getCssToken('--outline-variant'),
+      onSurface: getCssToken('--on-surface'),
+      onSurfaceVariant: getCssToken('--on-surface-variant')
+    };
+
+    // --- SECTION 01A: 7 STRATEGIES DATA (backticks for all strings) ---
+    const ROHN_PILLARS = [
+      {
+        code: `01 / GOALS`,
+        title: `Ask with Intelligence & Faith`,
+        summary: `Goals that merely aim to scrape up enough money to pay bills drain energy. Well-defined goals answer how high, how long, how much, when, and what color—acting like magnets whose pull strengthens the sharper you chisel them.`,
+        drift: `Mumbling vague wishes; letting monthly bill survival become your ceiling.`,
+        practice: `Define exact figures, timelines, and standards—then act with childlike faith that you can achieve them.`
+      },
+      {
+        code: `02 / KNOWLEDGE`,
+        title: `Capture & Rerun the Tapes`,
+        summary: `Wisdom comes from two sources: personal reflection ("rerunning the tapes" of your own days) and studying others through books and attentive listening—such as taking a successful person to dinner and listening.`,
+        drift: `Merely going through your days, letting great ideas pass unrecorded and leaving books unread.`,
+        practice: `Keep a journal or project book, photograph key moments, read relentlessly, and feed mentors to listen.`
+      },
+      {
+        code: `03 / VALUE`,
+        title: `Use Winter to Become Better`,
+        summary: `Two salespeople with the same company, product, and tenure can earn $2,000 vs. $4,000 a month because the marketplace pays for value. Mature people use downturns ("winters") to build skill rather than waiting passively for summer.`,
+        drift: `Wishing problems were smaller or conditions easier while personal skill stays stagnant.`,
+        practice: `Apply Shoaff’s rule: wish for more skills and more wisdom so spring finds you exponentially stronger.`
+      },
+      {
+        code: `04 / PRIORITIES`,
+        title: `Separate Majors from Minors`,
+        summary: `Before committing effort, ask: "Is this a major or a minor?" In sales, driving across town to meet a prospect is minor time—essential, yet unpaid. Only time spent directly in front of the prospect is major time.`,
+        drift: `Spending major hours on minor logistics; driving across town before walking across the street.`,
+        practice: `Guard major creation and prospect-facing hours ruthlessly against low-leverage busywork.`
+      },
+      {
+        code: `05 / CAPITAL`,
+        title: `Never Spend the Whole Dollar`,
+        summary: `Adapted from The Richest Man in Babylon and Johnny’s soap profit: after paying taxes, commit 10¢ to charity and at least 10¢ to capital investment so you can buy, fix, or manufacture—growing from one bottle of soap to two.`,
+        drift: `Spending 100% of profit on consumption and wondering why income never produces freedom.`,
+        practice: `Build the 10% giving and 10%+ capital habit while the numbers are small so it scales to millions.`
+      },
+      {
+        code: `06 / TIME`,
+        title: `Master Your 24-Hour Allotment`,
+        summary: `We will never have more than 24 hours a day. Organizing thoughts on paper—using a daily log like a Day-Timer for schedules, expenses, call notes, and to-do lists—turns drifting hours into deliberate output.`,
+        drift: `Muddling your daily allotment by carrying commitments loosely in your head.`,
+        practice: `Adopt a two-quarters confidence mentality and log daily execution, meeting outcomes, and next actions.`
+      },
+      {
+        code: `07 / RESOLVE`,
+        title: `Lifestyle & The Power of "I Will"`,
+        summary: `Lifestyle is style over amount—appreciating music, art, and finer experiences rather than merely buying more. Sustaining it requires Disraeli’s resolve: staking your effort on your purpose until you wave from the peak.`,
+        drift: `Settling for lower tastes and abandoning the climb when the slope turns steep and rocky.`,
+        practice: `Cultivate higher tastes intentionally and back them with disciplined, consistent effort.`
+      }
+    ];
+
+    let activePillarIdx = 0;
+
+    function renderPillarButtons() {
+      const container = document.getElementById('pillar-buttons');
+      if (!container) return;
+      container.innerHTML = '';
+      ROHN_PILLARS.forEach((p, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'btn pillar-btn' + (idx === activePillarIdx ? ' is-active' : '');
+        btn.onclick = function () { selectPillar(idx); };
+        btn.innerHTML = `<span class="pillar-code">${p.code}</span><span>${p.title}</span>`;
+        container.appendChild(btn);
+      });
+    }
+
+    function selectPillar(idx) {
+      activePillarIdx = idx;
+      const p = ROHN_PILLARS[idx];
+      if (!p) return;
+      renderPillarButtons();
+      const tag = document.getElementById('pillar-tag');
+      const title = document.getElementById('pillar-title');
+      const summary = document.getElementById('pillar-summary');
+      const drift = document.getElementById('pillar-drift');
+      const practice = document.getElementById('pillar-practice');
+      if (tag) tag.textContent = p.code;
+      if (title) title.textContent = p.title;
+      if (summary) summary.textContent = p.summary;
+      if (drift) drift.textContent = p.drift;
+      if (practice) practice.textContent = p.practice;
+    }
+
+    // --- SECTION 01B: CAPITAL ALLOCATION LAB ---
+    let rohnChartInstance = null;
+
+    function formatCurrency(val) {
+      if (val < 100) return `$${val.toFixed(2)}`;
+      return `$${Math.round(val).toLocaleString('en-US')}`;
+    }
+
+    function syncRohnIncomeFromSlider(val) {
+      const num = document.getElementById('rohn-income-num');
+      if (num) num.value = val;
+      updateRohnModel();
+    }
+    function syncRohnIncomeFromNumber(val) {
+      const slider = document.getElementById('rohn-income-slider');
+      const clamped = Math.min(15000, Math.max(1, Number(val) || 1));
+      if (slider) slider.value = clamped;
+      updateRohnModel();
+    }
+
+    function syncRohnCharityFromSlider(val) {
+      const num = document.getElementById('rohn-charity-num');
+      if (num) num.value = val;
+      updateRohnModel();
+    }
+    function syncRohnCharityFromNumber(val) {
+      const slider = document.getElementById('rohn-charity-slider');
+      const clamped = Math.min(25, Math.max(0, Number(val) || 0));
+      if (slider) slider.value = clamped;
+      updateRohnModel();
+    }
+
+    function syncRohnCapitalFromSlider(val) {
+      const num = document.getElementById('rohn-capital-num');
+      if (num) num.value = val;
+      updateRohnModel();
+    }
+    function syncRohnCapitalFromNumber(val) {
+      const slider = document.getElementById('rohn-capital-slider');
+      const clamped = Math.min(40, Math.max(0, Number(val) || 0));
+      if (slider) slider.value = clamped;
+      updateRohnModel();
+    }
+
+    function syncRohnReturnFromSlider(val) {
+      const num = document.getElementById('rohn-return-num');
+      if (num) num.value = val;
+      updateRohnModel();
+    }
+    function syncRohnReturnFromNumber(val) {
+      const slider = document.getElementById('rohn-return-slider');
+      const clamped = Math.min(15, Math.max(2, Number(val) || 2));
+      if (slider) slider.value = clamped;
+      updateRohnModel();
+    }
+
+    function applyRohnPreset(income, charity, capital) {
+      const incS = document.getElementById('rohn-income-slider');
+      const incN = document.getElementById('rohn-income-num');
+      const chS = document.getElementById('rohn-charity-slider');
+      const chN = document.getElementById('rohn-charity-num');
+      const capS = document.getElementById('rohn-capital-slider');
+      const capN = document.getElementById('rohn-capital-num');
+      if (incS) incS.value = Math.min(15000, income);
+      if (incN) incN.value = income;
+      if (chS) chS.value = charity;
+      if (chN) chN.value = charity;
+      if (capS) capS.value = capital;
+      if (capN) capN.value = capital;
+      updateRohnModel();
+    }
+
+    function computeCompoundedSeries(monthlyContrib, annualRatePct, years) {
+      const monthlyRate = (annualRatePct / 100) / 12;
+      const series = [0];
+      let balance = 0;
+      for (let y = 1; y <= years; y++) {
+        for (let m = 0; m < 12; m++) {
+          balance = (balance + monthlyContrib) * (1 + monthlyRate);
+        }
+        series.push(balance);
+      }
+      return series;
+    }
+
+    function updateRohnModel() {
+      const incEl = document.getElementById('rohn-income-num');
+      const chEl = document.getElementById('rohn-charity-num');
+      const capEl = document.getElementById('rohn-capital-num');
+      const retEl = document.getElementById('rohn-return-num');
+      const msgEl = document.getElementById('rohn-validation-msg');
+
+      const income = Math.max(1, Number(incEl ? incEl.value : 4000) || 4000);
+      let charityPct = Math.max(0, Number(chEl ? chEl.value : 10) || 0);
+      let capitalPct = Math.max(0, Number(capEl ? capEl.value : 10) || 0);
+      const returnPct = Math.max(0, Number(retEl ? retEl.value : 8) || 0);
+
+      if (charityPct + capitalPct > 100) {
+        if (msgEl) msgEl.textContent = `Charity + Capital exceeds 100% of profit. Lower one slider so living allocation remains positive.`;
+        capitalPct = Math.max(0, 100 - charityPct);
+      } else {
+        if (msgEl) msgEl.textContent = ``;
+      }
+
+      const livingPct = Math.max(0, 100 - charityPct - capitalPct);
+      const charityMonthly = income * (charityPct / 100);
+      const capitalMonthly = income * (capitalPct / 100);
+      const livingMonthly = income * (livingPct / 100);
+
+      const chDollarsEl = document.getElementById('rohn-charity-dollars');
+      const capDollarsEl = document.getElementById('rohn-capital-dollars');
+      if (chDollarsEl) chDollarsEl.textContent = `${formatCurrency(charityMonthly)}/mo`;
+      if (capDollarsEl) capDollarsEl.textContent = `${formatCurrency(capitalMonthly)}/mo`;
+
+      const years = 10;
+      const userSeries = computeCompoundedSeries(capitalMonthly, returnPct, years);
+      const baseline10Series = computeCompoundedSeries(income * 0.10, returnPct, years);
+      const spendAllSeries = Array(years + 1).fill(0);
+
+      const finalPool = userSeries[years];
+      const totalContributed = capitalMonthly * 12 * years;
+
+      const poolEl = document.getElementById('rohn-kpi-pool');
+      const contribEl = document.getElementById('rohn-kpi-contrib');
+      const livingEl = document.getElementById('rohn-kpi-living');
+      const livingPctEl = document.getElementById('rohn-kpi-living-pct');
+
+      if (poolEl) poolEl.textContent = formatCurrency(finalPool);
+      if (contribEl) contribEl.textContent = `${formatCurrency(totalContributed)} principal + growth`;
+      if (livingEl) livingEl.textContent = formatCurrency(livingMonthly);
+      if (livingPctEl) livingPctEl.textContent = `${livingPct.toFixed(0)}% of after-tax profit`;
+
+      const canvas = document.getElementById('rohn-chart');
+      if (!canvas || typeof Chart === 'undefined') return;
+
+      const labels = Array.from({ length: years + 1 }, (_, i) => `Yr ${i}`);
+      const datasets = [
+        {
+          label: `Your Capital Plan (${capitalPct}%)`,
+          data: userSeries,
+          borderColor: COLORS.secondary,
+          backgroundColor: COLORS.secondary,
+          borderWidth: 2.5,
+          tension: 0.25,
+          pointRadius: 2.5
+        },
+        {
+          label: `Rohn 10% Capital Baseline`,
+          data: baseline10Series,
+          borderColor: COLORS.gold,
+          backgroundColor: COLORS.gold,
+          borderDash: [5, 4],
+          borderWidth: 2,
+          tension: 0.25,
+          pointRadius: 0
+        },
+        {
+          label: `Spend 100% (Broke)`,
+          data: spendAllSeries,
+          borderColor: COLORS.context,
+          backgroundColor: COLORS.context,
+          borderWidth: 1.5,
+          pointRadius: 0
+        }
+      ];
+
+      if (rohnChartInstance) {
+        rohnChartInstance.data.labels = labels;
+        rohnChartInstance.data.datasets = datasets;
+        rohnChartInstance.update();
+      } else {
+        rohnChartInstance = new Chart(canvas.getContext('2d'), {
+          type: 'line',
+          data: { labels, datasets },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: {
+                position: 'bottom',
+                labels: {
+                  boxWidth: 12,
+                  color: COLORS.onSurface,
+                  font: { family: getCssToken('--font-label'), size: 11 }
+                }
+              },
+              tooltip: {
+                callbacks: {
+                  label: function (ctx) {
+                    return `${ctx.dataset.label}: ${formatCurrency(ctx.parsed.y)}`;
+                  }
+                }
+              }
+            },
+            scales: {
+              x: {
+                grid: { display: false },
+                ticks: { color: COLORS.onSurfaceVariant, font: { family: getCssToken('--font-label'), size: 11 } }
+              },
+              y: {
+                grid: { color: COLORS.outlineVariant },
+                ticks: {
+                  color: COLORS.onSurfaceVariant,
+                  font: { family: getCssToken('--font-label'), size: 11 },
+                  callback: function (v) { return formatCurrency(v); }
+                }
+              }
+            }
+          }
+        });
+      }
+    }
+
+    // --- SECTION 02A: CASHFLOW QUADRANT ---
+    const QUADRANT_DATA = {
+      E: {
+        sideLabel: `Left Side &middot; Job Security`,
+        vacationLabel: `Vacation Test: Pay Stops Without PTO`,
+        title: `E — Employee ("Have a Job")`,
+        desc: `Driven by the Industrial-Age promise of a steady paycheck and pension. However, traditional education programs students through fear of mistakes to seek E-quadrant security—even as companies shift from defined-benefit pensions to self-funded retirement.`,
+        flow: [
+          { text: `1. EARN ($30k)`, cls: `` },
+          { text: `2. TAXED FIRST (Withheld → ~$15k)`, cls: `is-tax` },
+          { text: `3. SPEND (Mortgage & Bills)`, cls: `` }
+        ],
+        lesson: `Every pay raise pushes a high-earning E into higher tax brackets, often tempting them to buy a bigger house for interest write-offs—increasing debt and work hours simultaneously.`
+      },
+      S: {
+        sideLabel: `Left Side &middot; Solo Mastery`,
+        vacationLabel: `Vacation Test: Income Stops When You Leave`,
+        title: `S — Self-Employed ("Own a Job")`,
+        desc: `Specialists like dentists, doctors, or solo consultants who spend years mastering a craft. The S is the system: clients love their personal work, but because the business depends on their own hands, taking a vacation shuts off revenue.`,
+        flow: [
+          { text: `1. EARN (Personal Hours)`, cls: `` },
+          { text: `2. TAXED (Self-Employment + Income)`, cls: `is-tax` },
+          { text: `3. SPEND (Limited Leverage)`, cls: `` }
+        ],
+        lesson: `True B-quadrant investors hesitate to invest in an S who doesn’t know the difference between a product and a replicable system, or who tries to do everything alone.`
+      },
+      B: {
+        sideLabel: `Right Side &middot; System Leverage`,
+        vacationLabel: `Vacation Test: System Runs Without You`,
+        title: `B — Business Owner ("Own a System")`,
+        desc: `A B builds or buys a reliable business system and hires competent people to operate it. Kiyosaki recommends mastering the B quadrant before becoming a serious Investor—learning to overcome rejection (sales) and lead diverse people.`,
+        flow: [
+          { text: `1. EARN (Via Corporation)`, cls: `` },
+          { text: `2. SPEND (Pre-Tax Operations)`, cls: `is-shield` },
+          { text: `3. TAXED (On Net Remaining)`, cls: `` }
+        ],
+        lesson: `Building from scratch involves two variables: the system and the people running it. Passing income through a corporate structure lets you legally expense operations before taxation.`
+      },
+      I: {
+        sideLabel: `Right Side &middot; Capital Leverage`,
+        vacationLabel: `Vacation Test: Assets Generate Cash Flow`,
+        title: `I — Investor ("Money Works for You")`,
+        desc: `True I’s invest in stable B-quadrant systems and cash-flowing assets, staying emotionally neutral to winning and losing. Yet over 50% of the population sits at Level 1 ("Zero-Financial-Intelligence"): earning well, driving luxury cars, and holding bad debt.`,
+        flow: [
+          { text: `1. ASSET EARNS (Rent / Dividends)`, cls: `is-shield` },
+          { text: `2. TAX-ADVANTAGED FLOW`, cls: `is-shield` },
+          { text: `3. REINVEST / EXPAND`, cls: `` }
+        ],
+        lesson: `Savers holding low-yield bonds lose when inflation outpaces interest (e.g., 3% bond vs. 5% inflation). Great investors rely on financial statement facts, never market opinions.`
+      }
+    };
+
+    function selectQuadrant(key) {
+      const q = QUADRANT_DATA[key];
+      if (!q) return;
+      ['E', 'S', 'B', 'I'].forEach(k => {
+        const btn = document.getElementById(`quad-btn-${k}`);
+        if (btn) btn.classList.toggle('is-active', k === key);
+      });
+      const sideEl = document.getElementById('quad-side-label');
+      const vacEl = document.getElementById('quad-vacation-label');
+      const titleEl = document.getElementById('quad-detail-title');
+      const descEl = document.getElementById('quad-detail-desc');
+      const flowEl = document.getElementById('quad-flow-pipeline');
+      const lessonEl = document.getElementById('quad-detail-lesson');
+
+      if (sideEl) sideEl.innerHTML = q.sideLabel;
+      if (vacEl) vacEl.textContent = q.vacationLabel;
+      if (titleEl) titleEl.textContent = q.title;
+      if (descEl) descEl.textContent = q.desc;
+      if (lessonEl) lessonEl.textContent = q.lesson;
+
+      if (flowEl) {
+        flowEl.innerHTML = '';
+        q.flow.forEach((step, idx) => {
+          const span = document.createElement('span');
+          span.className = `flow-node ${step.cls}`;
+          span.textContent = step.text;
+          flowEl.appendChild(span);
+          if (idx < q.flow.length - 1) {
+            const arrow = document.createElement('span');
+            arrow.className = 'index-num';
+            arrow.textContent = '→';
+            flowEl.appendChild(arrow);
+          }
+        });
+      }
+    }
+
+    // --- SECTION 02B: TWO SETS OF BOOKS ---
+    function setDebtMode(mode) {
+      const badBtn = document.getElementById('debt-btn-bad');
+      const goodBtn = document.getElementById('debt-btn-good');
+      const badge = document.getElementById('debt-your-badge');
+      const yourAssets = document.getElementById('debt-your-assets');
+      const yourLiab = document.getElementById('debt-your-liabilities');
+      const bankAssets = document.getElementById('debt-bank-assets');
+      const exp = document.getElementById('debt-explanation');
+
+      if (badBtn) badBtn.classList.toggle('is-active', mode === 'bad');
+      if (goodBtn) goodBtn.classList.toggle('is-active', mode === 'good');
+
+      if (mode === 'bad') {
+        if (badge) {
+          badge.className = 'tag tag-error';
+          badge.textContent = `Paid by Your Sweat`;
+        }
+        if (yourAssets) {
+          yourAssets.innerHTML = `<div class="ledger-item is-empty">No cash flow generated</div>`;
+        }
+        if (yourLiab) {
+          yourLiab.innerHTML = `
+            <div class="ledger-item is-liability">Personal Mortgage (-$2,200/mo)</div>
+            <div class="ledger-item is-liability">Car Loan &amp; Credit Cards</div>
+          `;
+        }
+        if (bankAssets) {
+          bankAssets.innerHTML = `<div class="ledger-item is-asset">Your Mortgage (+$2,200/mo)</div>`;
+        }
+        if (exp) {
+          exp.textContent = `Under Bad Debt, every liability means you are an employee of the lender’s money. Take out a 30-year loan on a personal liability and you become a 30-year employee—and they do not give you a gold watch when the debt is retired.`;
+        }
+      } else {
+        if (badge) {
+          badge.className = 'tag tag-positive';
+          badge.textContent = `Paid by Tenant`;
+        }
+        if (yourAssets) {
+          yourAssets.innerHTML = `<div class="ledger-item is-asset">Rental Cash Flow (+$2,650/mo rent)</div>`;
+        }
+        if (yourLiab) {
+          yourLiab.innerHTML = `<div class="ledger-item is-liability">Rental Loan (-$2,200/mo covered by tenant)</div>`;
+        }
+        if (bankAssets) {
+          bankAssets.innerHTML = `<div class="ledger-item is-asset">Loan Receivable (+$2,200/mo)</div>`;
+        }
+        if (exp) {
+          exp.textContent = `Under Good Debt, the bank still gives you the loan and records it as their asset—but your tenant pays it off for you while producing positive net cash flow (+$450/mo here) on your side of the ledger.`;
+        }
+      }
+    }
+
+    // --- SECTION 03A: DIGITAL NERVOUS SYSTEM CASES ---
+    const GATES_CASES = [
+      {
+        company: `Marks & Spencer`,
+        sector: `Retail POS`,
+        metric: `Intraday Stock Adjustment`,
+        before: `Merchandisers waited for overnight batch totals from the previous day’s sales—making sandwiches at night without live visibility into store-level buying patterns.`,
+        after: `Electronic POS data streams from every store to London throughout the day, allowing merchandisers to spot exceptions and adjust inventory across the entire chain in real time.`
+      },
+      {
+        company: `Promus Hotels`,
+        sector: `Hospitality`,
+        metric: `100% Front-Line Guarantee`,
+        before: `Standard hotel "satisfaction guarantees" offered a discount or upgrade on a future visit—acting as a delayed sales tool rather than immediate accountability.`,
+        after: `Any employee—front desk clerk, maid, or maintenance engineer—can waive charges for the current stay on the spot, tying complaints directly to fast resolution.`
+      },
+      {
+        company: `Saturn Corp.`,
+        sector: `Manufacturing`,
+        metric: `120,000 Sensors / 6 Seconds`,
+        before: `Switch failures or quality defects on the line required slow manual tracing across isolated areas of the plant.`,
+        after: `All 120,000 plant sensors are analyzed every 6 seconds in a single graphical view; any employee on the intranet can inspect the top 10 quality problems from the past two hours.`
+      },
+      {
+        company: `Nabisco (Journey)`,
+        sector: `Product Dev`,
+        metric: `Days vs. Weeks/Months`,
+        before: `Sequential product launches let packaging or formulation mismatches drag across weeks or months before stakeholders intervened.`,
+        after: `The Journey app enforces firm Go/No-Go business rules: if a lemon cookie misses its consumer test score, key stakeholders receive instant e-mail alerts for immediate review.`
+      },
+      {
+        company: `Boeing (777 & Prod)`,
+        sector: `Aerospace`,
+        metric: `1,000 Legacy Systems Replaced`,
+        before: `Design was only 20% of aircraft work; the remaining 80% relied on 1,000 custom production systems dating back to 1959, causing wrong parts to be built.`,
+        after: `Unifying design and production into digital processes dismantled hidden "bad-process time bombs" before collisions or omissions occurred on the factory floor.`
+      },
+      {
+        company: `Coca-Cola (Inform)`,
+        sector: `Global Marketing`,
+        metric: `Granular Regional Intelligence`,
+        before: `Cost accounting dominated IT usage, leaving marketers unable to quickly synthesize why regional consumption varied sharply.`,
+        after: `The Inform tool fuses internal sales with Nielsen, focus groups, and UN income data—explaining why consumers in the Bronx drink half as much Coke as Staten Island.`
+      },
+      {
+        company: `Microsoft (HeadTrax)`,
+        sector: `HR & Operations`,
+        metric: `Zero Paper Handoffs`,
+        before: `Hiring contingent or regular staff meant paper forms, zero up-front budget verification, and manual coordination across facilities, IT, and mailrooms.`,
+        after: `One intranet form provisions voice-mail, e-mail, preinstalled PCs, office furniture, and automatic up-front assignment cost budgeting.`
+      },
+      {
+        company: `Acadian Ambulance`,
+        sector: `Health Care`,
+        metric: `Minutes Saved En Route`,
+        before: `EMTs faced uncertainty over whether to delay departure to start an IV on-scene or attempt it inside a moving ambulance.`,
+        after: `Analyzing data captured on pen-based PCs proved IV success rates were identical either way—making en route IVs standard procedure and cutting transport delays.`
+      }
+    ];
+
+    let activeCaseIdx = 0;
+
+    function renderCaseButtons() {
+      const container = document.getElementById('case-buttons');
+      if (!container) return;
+      container.innerHTML = '';
+      GATES_CASES.forEach((c, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'btn case-btn' + (idx === activeCaseIdx ? ' is-active' : '');
+        btn.onclick = function () { selectCase(idx); };
+        btn.innerHTML = `<span class="case-sector">${c.sector}</span><span>${c.company}</span>`;
+        container.appendChild(btn);
+      });
+    }
+
+    function selectCase(idx) {
+      activeCaseIdx = idx;
+      const c = GATES_CASES[idx];
+      if (!c) return;
+      renderCaseButtons();
+      const sectorEl = document.getElementById('case-sector-tag');
+      const titleEl = document.getElementById('case-company-title');
+      const metricEl = document.getElementById('case-metric');
+      const beforeEl = document.getElementById('case-before-text');
+      const afterEl = document.getElementById('case-after-text');
+
+      if (sectorEl) sectorEl.textContent = c.sector;
+      if (titleEl) titleEl.textContent = c.company;
+      if (metricEl) metricEl.textContent = c.metric;
+      if (beforeEl) beforeEl.textContent = c.before;
+      if (afterEl) afterEl.textContent = c.after;
+    }
+
+    function setReflexMode(mode) {
+      const paperBtn = document.getElementById('mode-btn-paper');
+      const digBtn = document.getElementById('mode-btn-digital');
+      const paperPanel = document.getElementById('case-paper-panel');
+      const digPanel = document.getElementById('case-digital-panel');
+
+      if (paperBtn) paperBtn.classList.toggle('is-active', mode === 'paper');
+      if (digBtn) digBtn.classList.toggle('is-active', mode === 'digital');
+
+      if (paperPanel) paperPanel.classList.toggle('is-highlighted-paper', mode === 'paper');
+      if (digPanel) digPanel.classList.toggle('is-highlighted-digital', mode === 'digital');
+    }
+
+    // --- SECTION 03B: ORGANIZATIONAL REFLEX DIAGNOSTIC ---
+    let diagChartInstance = null;
+
+    function updateDiagnostic() {
+      const fields = [
+        { id: 'diag-badnews', valId: 'diag-val-badnews', label: `Bad News Flow` },
+        { id: 'diag-managers', valId: 'diag-val-managers', label: `Manager Data` },
+        { id: 'diag-process', valId: 'diag-val-process', label: `Simple Processes` },
+        { id: 'diag-frontline', valId: 'diag-val-frontline', label: `Front-Line Power` },
+        { id: 'diag-cio', valId: 'diag-val-cio', label: `Strategic IT` }
+      ];
+
+      const scores = fields.map(f => {
+        const el = document.getElementById(f.id);
+        const val = el ? Number(el.value) : 3;
+        const valEl = document.getElementById(f.valId);
+        if (valEl) valEl.textContent = `${val} / 5`;
+        return val;
+      });
+
+      const total = scores.reduce((a, b) => a + b, 0);
+      const totalEl = document.getElementById('diag-total-score');
+      const readoutEl = document.getElementById('diag-readout');
+
+      if (totalEl) totalEl.textContent = `${total} / 25`;
+      if (readoutEl) {
+        if (total >= 21) {
+          readoutEl.textContent = `Adaptive Learning Organism: Information moves at thought speed; front-line employees and product teams convert customer friction into competitive lead.`;
+        } else if (total >= 13) {
+          readoutEl.textContent = `Transitional Nervous System: Digital tools exist, but batch reporting or handoff friction still slows exception handling and customer-to-R&D loops.`;
+        } else {
+          readoutEl.textContent = `Paper-Bound Silo: High risk of hidden "bad-process time bombs," delayed bad news, and managers waiting on upper-tier reports instead of acting.`;
+        }
+      }
+
+      const canvas = document.getElementById('diag-chart');
+      if (!canvas || typeof Chart === 'undefined') return;
+
+      const labels = fields.map(f => f.label);
+      const dataset = {
+        label: `Organization Reflex Profile`,
+        data: scores,
+        borderColor: COLORS.secondary,
+        backgroundColor: getCssToken('--surface-container-high'),
+        borderWidth: 2,
+        pointBackgroundColor: COLORS.gold,
+        pointRadius: 4
+      };
+
+      if (diagChartInstance) {
+        diagChartInstance.data.datasets[0].data = scores;
+        diagChartInstance.update();
+      } else {
+        diagChartInstance = new Chart(canvas.getContext('2d'), {
+          type: 'radar',
+          data: {
+            labels,
+            datasets: [dataset]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: false }
+            },
+            scales: {
+              r: {
+                min: 0,
+                max: 5,
+                ticks: {
+                  stepSize: 1,
+                  backdropColor: 'transparent',
+                  color: COLORS.onSurfaceVariant,
+                  font: { family: getCssToken('--font-label'), size: 10 }
+                },
+                grid: { color: COLORS.outlineVariant },
+                angleLines: { color: COLORS.outlineVariant },
+                pointLabels: {
+                  color: COLORS.onSurface,
+                  font: { family: getCssToken('--font-label'), size: 11, weight: '600' }
+                }
+              }
+            }
+          }
+        });
+      }
+    }
+
+    // --- SCROLL REVEAL (IntersectionObserver) ---
+    function initRevealObserver() {
+      const sections = document.querySelectorAll('.reveal-section');
+      if (!('IntersectionObserver' in window)) {
+        sections.forEach(s => s.classList.add('is-visible'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+
+      sections.forEach(sec => observer.observe(sec));
+    }
+
+    // Initialize everything once DOM is ready
+    document.addEventListener('DOMContentLoaded', function () {
+      selectPillar(0);
+      updateRohnModel();
+      selectQuadrant('B');
+      setDebtMode('bad');
+      selectCase(0);
+      setReflexMode('digital');
+      updateDiagnostic();
+      initRevealObserver();
+      if (typeof lucide !== 'undefined' && lucide.createIcons) {
+        lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+	<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7993870430763010" crossorigin="anonymous"></script>
+	<script src='https://reserve.alreflections.net/treateAlreflectionsBlogger.js' defer></script>
+</html>
