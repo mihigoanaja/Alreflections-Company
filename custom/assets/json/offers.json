@@ -8,19 +8,19 @@
 	{
 		"title": "Build a Professional Website",
 		"description": "Give your business, organization or personal brand a professional online presence with a website designed around your goals.",
-		"cta": "Request Website Development",
+		"cta": "Request Website",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html"
 	},
 	{
 		"title": "Develop Your Own Software",
 		"description": "Turn your business idea into a functional digital product with custom software, web applications, business systems and development support.",
-		"cta": "Discuss Your Software Project",
-		"url": "https://company.alreflections.net/"
+		"cta": "Discuss Your Project",
+		"url": "https://company.alreflections.net/services"
 	},
 	{
 		"title": "Start Selling Online With SawaSoko",
 		"description": "Create your own online store, showcase your products and reach customers through an expanding multivendor marketplace.",
-		"cta": "Become a SawaSoko Vendor",
+		"cta": "Become a Seller",
 		"url": "https://sawasoko.alreflections.net"
 	},
 	{
@@ -56,14 +56,14 @@
 	{
 		"title": "Give Your Business a Stronger Brand Identity",
 		"description": "Build a recognizable business identity through professional branding, creative design and strategic digital presentation.",
-		"cta": "Request Branding Services",
+		"cta": "Request Branding",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html"
 	},
 	{
 		"title": "Promote Your Book to More Readers",
 		"description": "Explore publishing and promotional opportunities designed to help authors present their work and connect with potential readers.",
 		"cta": "Explore Book Promotion",
-		"url": "https://company.alreflections.net/"
+		"url": "https://company.alreflections.net/instant-pen"
 	},
 	{
 		"title": "Launch Your Own Online Course",
@@ -74,7 +74,7 @@
 	{
 		"title": "Create a Powerful Social Media Presence",
 		"description": "Explore content creation, social media management and promotional strategies that help businesses communicate consistently with their audiences.",
-		"cta": "Request Marketing Support",
+		"cta": "Request Support",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html"
 	},
 	{
@@ -128,19 +128,19 @@
 	{
 		"title": "Get Support for Your Startup",
 		"description": "Explore Alreflections Startup Giftguide, an initiative offering selected entrepreneurs a professional website and twelve months of business guidance.",
-		"cta": "Explore Startup Support",
+		"cta": "Explore Support",
 		"url": "https://www.alreflections.net/"
 	},
 	{
 		"title": "Advertise Your Business Across Digital Platforms",
 		"description": "Explore advertising, sponsorship and promotional opportunities across the Alreflections digital ecosystem.",
-		"cta": "Advertise With Alreflections",
+		"cta": "Explore Advertising",
 		"url": "https://www.alreflections.net/"
 	},
 	{
 		"title": "Get Professional Digital Creative Services",
 		"description": "Combine technology, creativity and strategic guidance to improve your brand presentation and digital experience.",
-		"cta": "Explore Digital Creative",
+		"cta": "Explore Searvices",
 		"url": "https://company.alreflections.net/"
 	},
 	{
@@ -170,7 +170,7 @@
 	{
 		"title": "Get Custom Technology Solutions for Your Organization",
 		"description": "Explore institutional websites, customer portals, workflow systems, reporting platforms, digital communication infrastructure and customized software.",
-		"cta": "Discuss an Enterprise Project",
+		"cta": "Discuss the Project",
 		"url": "https://company.alreflections.net/"
 	},
 	{
@@ -189,7 +189,7 @@
 	{
 		"title": "Give Your Business a Website That Builds Trust",
 		"description": "Help prospective customers understand what you offer before they contact you. Get a professional website designed around your business identity and objectives.",
-		"cta": "Request a Business Website",
+		"cta": "Request a Website",
 		"url": "https://www.alreflections.net/2026/11/what-kind-of-website-does-alreflections.html",
 		"keywords": ["business website", "web design", "business growth"]
 	},
@@ -203,98 +203,98 @@
 	{
 		"title": "Build a Website for Your Organization",
 		"description": "Give your organization a professional online presence for communicating its mission, services, activities and achievements.",
-		"cta": "Develop Our Organization Website",
+		"cta": "Develop Our Website",
 		"url": "https://company.alreflections.net/services",
 		"keywords": ["institutional website", "organization", "web development"]
 	},
 	{
 		"title": "Turn Your Idea Into a Custom Web Application",
 		"description": "Have a digital product in mind? Explore custom web application development built around your idea, users and required functionality.",
-		"cta": "Build My Web Application",
+		"cta": "Build My Web App",
 		"url": "https://company.alreflections.net/services",
 		"keywords": ["web application", "custom software", "digital product"]
 	},
 	{
 		"title": "Convert Your Existing Website Into a Mobile App",
 		"description": "Explore extending your existing website into a mobile application experience without necessarily starting an entirely new development project.",
-		"cta": "Explore Website to App Conversion",
+		"cta": "Explore Now",
 		"url": "https://www.alreflections.net/2026/12/your-website-deserves-more-than-browser.html",
 		"keywords": ["mobile app", "website conversion", "app development"]
 	},
 	{
 		"title": "Let's Build a Website That Works on Every Screen",
 		"description": "Give visitors a consistent browsing experience across smartphones, tablets and computers with responsive website development.",
-		"cta": "Get a Responsive Website",
+		"cta": "Get a Website",
 		"url": "https://www.alreflections.net/2026/11/what-kind-of-website-does-alreflections.html",
 		"keywords": ["responsive design", "mobile friendly", "website development"]
 	},
 	{
 		"title": "Let's Create a Website for Your Personal Brand",
 		"description": "Give your professional work, experience, portfolio and services a dedicated online home that you control.",
-		"cta": "Build My Personal Website",
+		"cta": "Build My Website",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html",
 		"keywords": ["personal website", "portfolio", "personal branding"]
 	},
 	{
 		"title": "Let's Develop a Website for Your School",
 		"description": "Help parents, students and other stakeholders discover your institution, access information and understand its educational offering.",
-		"cta": "Build Our School Website",
+		"cta": "Build Our Website",
 		"url": "https://company.alreflections.net/services",
 		"keywords": ["school website", "education", "institutional technology"]
 	},
 	{
 		"title": "Let's Create a Professional Website for Your Hotel",
 		"description": "Present your accommodation, facilities and services professionally while giving prospective guests a convenient way to explore your offering.",
-		"cta": "Develop Our Hotel Website",
+		"cta": "Develop Our Website",
 		"url": "https://www.alreflections.net/2026/11/what-kind-of-website-does-alreflections.html",
 		"keywords": ["hotel website", "hospitality", "web development"]
 	},
 	{
 		"title": "Let's Build a Website for Your NGO",
 		"description": "Communicate your mission, programs, impact and opportunities through a professional digital presence.",
-		"cta": "Create Our NGO Website",
+		"cta": "Create Our Website",
 		"url": "https://company.alreflections.net/services",
 		"keywords": ["NGO website", "nonprofit", "digital presence"]
 	},
 	{
 		"title": "Website for Your Real Estate Business",
 		"description": "Present properties, services and business information through a website designed to help prospective clients explore your offering.",
-		"cta": "Build My Real Estate Website",
+		"cta": "Explore Now",
 		"url": "https://www.alreflections.net/2026/11/what-kind-of-website-does-alreflections.html",
 		"keywords": ["real estate website", "property", "web development"]
 	},
 	{
 		"title": "Let's Build an Online Booking Platform",
 		"description": "Make it easier for customers to request appointments, bookings or reservations through a website designed around your business requirements.",
-		"cta": "Develop My Booking Platform",
+		"cta": "Explore Now",
 		"url": "https://www.alreflections.net/2026/11/what-kind-of-website-does-alreflections.html",
 		"keywords": ["booking website", "reservations", "appointments"]
 	},
 	{
 		"title": "Develop a Membership Management Website",
 		"description": "Explore a dedicated digital platform for presenting membership information and supporting the way your organization serves its members.",
-		"cta": "Build My Membership Platform",
+		"cta": "Explore Now",
 		"url": "https://www.alreflections.net/2026/11/what-kind-of-website-does-alreflections.html",
 		"keywords": ["membership website", "membership management", "web application"]
 	},
 	{
 		"title": "Create an E-Learning Platform",
 		"description": "Bring courses and learning resources together in a digital environment designed around your educational objectives and learners.",
-		"cta": "Develop My Learning Platform",
+		"cta": "Explore Now",
 		"url": "https://company.alreflections.net/services",
 		"keywords": ["elearning", "learning management", "education technology"]
 	},
 	{
 		"title": "Build Your Own SaaS Product",
 		"description": "Explore custom software development for subscription-based platforms, online tools, dashboards and digital business products.",
-		"cta": "Develop My SaaS Idea",
+		"cta": "Develop SaaS Idea",
 		"url": "https://company.alreflections.net/services",
 		"keywords": ["SaaS", "software development", "digital business"]
 	},
 	{
 		"title": "Get Professional Website Maintenance",
 		"description": "Keep your website supported with technical maintenance and assistance suited to its requirements.",
-		"cta": "Request Website Maintenance",
+		"cta": "Request Service",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html",
 		"keywords": ["website maintenance", "technical support", "hosting support"]
 	},
@@ -308,7 +308,7 @@
 	{
 		"title": "Get Professional Social Media Management",
 		"description": "Build a more consistent brand presence through social media strategy, content and audience engagement.",
-		"cta": "Improve My Social Media",
+		"cta": "Improve Social Media",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html",
 		"keywords": ["social media management", "digital marketing", "brand visibility"]
 	},
@@ -322,14 +322,14 @@
 	{
 		"title": "Reach More People Through Influencer Marketing",
 		"description": "Explore planned promotional campaigns that use relevant creators and influencers to introduce your products or services to new audiences.",
-		"cta": "Plan My Influencer Campaign",
+		"cta": "Plan My Campaign",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html",
 		"keywords": ["influencer marketing", "brand promotion", "campaigns"]
 	},
 	{
 		"title": "Give Your Business a Complete Brand Identity",
 		"description": "Build a consistent visual identity with professional branding and design that helps your business communicate what it represents.",
-		"cta": "Develop My Brand Identity",
+		"cta": "Explore Now",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html",
 		"keywords": ["branding", "brand identity", "graphic design"]
 	},
@@ -371,28 +371,28 @@
 	{
 		"title": "Develop Your Cybersecurity Fundamentals",
 		"description": "Build a foundation in cybersecurity, understand common digital threats and learn essential principles for protecting information and systems.",
-		"cta": "Explore Cybersecurity Training",
+		"cta": "Explore Training",
 		"url": "https://company.alreflections.net/rwanda/filp/oct-26-learn",
 		"keywords": ["cybersecurity", "digital security", "technology training"]
 	},
 	{
 		"title": "Learn Website Development From the Foundations",
 		"description": "Develop practical skills for creating websites, understanding web technologies and building projects of your own.",
-		"cta": "Explore Website Development Training",
+		"cta": "Explore Training",
 		"url": "https://skillbase.alreflections.net/",
 		"keywords": ["website development", "HTML", "CSS", "programming"]
 	},
 	{
 		"title": "Learn Digital Marketing and Online Promotion",
 		"description": "Explore digital marketing concepts including content strategy, SEO, sales funnels and affiliate marketing.",
-		"cta": "Explore Digital Marketing Training",
+		"cta": "Explore Training",
 		"url": "https://skillbase.alreflections.net/",
 		"keywords": ["digital marketing", "SEO", "affiliate marketing"]
 	},
 	{
 		"title": "Wanna Develop Programming Skills for Innovation",
 		"description": "Explore programming education focused on JavaScript, APIs and practical problem-solving through projects.",
-		"cta": "Explore Programming Training",
+		"cta": "Explore Training",
 		"url": "https://skillbase.alreflections.net/",
 		"keywords": ["JavaScript", "APIs", "programming"]
 	},
@@ -427,14 +427,14 @@
 	{
 		"title": "Build Your Personal Brand and Public Presence",
 		"description": "Develop a clearer professional identity and improve how you communicate your expertise, experience and ideas.",
-		"cta": "Explore Personal Branding Support",
+		"cta": "Explore Branding",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html",
 		"keywords": ["personal branding", "public speaking", "professional identity"]
 	},
 	{
 		"title": "Get Help Preparing Your Business Plan",
 		"description": "Organize your business concept, objectives and operating strategy into a structured business plan.",
-		"cta": "Prepare My Business Plan",
+		"cta": "Prepare Business Plan",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html",
 		"keywords": ["business plan", "business strategy", "entrepreneurship"]
 	},
@@ -455,35 +455,35 @@
 	{
 		"title": "Set Up an Affiliate Program for Your Business",
 		"description": "Explore the setup and strategy required to let approved partners promote your products or services through an affiliate arrangement.",
-		"cta": "Set Up My Affiliate Program",
+		"cta": "Start Set Up",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html",
 		"keywords": ["affiliate program", "affiliate marketing", "sales"]
 	},
 	{
 		"title": "Get Your Business Listed on Online Marketplaces",
 		"description": "Explore marketplace onboarding and listing support to help your products reach customers through online selling channels.",
-		"cta": "Explore Marketplace Onboarding",
+		"cta": "Explore Onboarding",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html",
 		"keywords": ["marketplace", "online selling", "product listings"]
 	},
 	{
 		"title": "Improve Your Customer Management and Lead Generation",
 		"description": "Explore CRM and automated lead generation solutions to help organize customer enquiries and improve follow-up processes.",
-		"cta": "Request a Customer Management System",
+		"cta": "Submit a Request",
 		"url": "https://company.alreflections.net/services",
 		"keywords": ["CRM", "lead generation", "customer management"]
 	},
 	{
 		"title": "Create Short Videos for Your Business",
 		"description": "Produce short-form promotional content for platforms such as Reels, TikTok and YouTube Shorts.",
-		"cta": "Request Short-Form Videos",
+		"cta": "Request Videos",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html",
 		"keywords": ["short videos", "Reels", "TikTok", "YouTube Shorts"]
 	},
 	{
 		"title": "Get Professional Photography and Videography",
 		"description": "Present your products, events and business activities through professional photography and video production.",
-		"cta": "Request Photo and Video Services",
+		"cta": "Request Services",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html",
 		"keywords": ["photography", "videography", "business media"]
 	},
@@ -504,42 +504,42 @@
 	{
 		"title": "Improve Your Online Reputation",
 		"description": "Take a more deliberate approach to how your business is represented and discovered online through reputation management support.",
-		"cta": "Discuss Reputation Management",
+		"cta": "Discuss The Management",
 		"url": "https://www.alreflections.net/p/alreflections-service-catalog-pricing.html",
 		"keywords": ["online reputation", "brand trust", "digital presence"]
 	},
 	{
 		"title": "Explore Technology Solutions for Your Institution",
 		"description": "Discuss institutional websites, customer onboarding, CRM, internal workflows, reporting and customized software with Alreflections.",
-		"cta": "Discuss Enterprise Solutions",
+		"cta": "Discuss The Solutions",
 		"url": "https://company.alreflections.net/express",
 		"keywords": ["enterprise solutions", "institutional technology", "digital transformation"]
 	},
 	{
 		"title": "Bring Your Organization's Processes Into the Digital Age",
 		"description": "Explore digital workflows, business technology and custom software designed to support your organization's operational requirements.",
-		"cta": "Discuss Digital Transformation",
+		"cta": "Discuss This",
 		"url": "https://company.alreflections.net/",
 		"keywords": ["digital transformation", "workflow", "business technology"]
 	},
 	{
 		"title": "Explore a Custom Solution for Your Unique Challenge",
 		"description": "Not every business problem has a ready-made answer. Share your requirements and explore whether an existing solution or custom development is appropriate.",
-		"cta": "Discuss My Custom Project",
+		"cta": "Explore Now",
 		"url": "https://company.alreflections.net/services",
 		"keywords": ["custom solution", "software development", "consultation"]
 	},
 	{
 		"title": "Explore a Strategic Partnership With Alreflections",
 		"description": "Start a conversation about collaboration, technology development, business opportunities and shared initiatives.",
-		"cta": "Explore Partnership Opportunities",
+		"cta": "Explore Now",
 		"url": "https://company.alreflections.net/",
 		"keywords": ["partnership", "collaboration", "business opportunities"]
 	},
 	{
 		"title": "Explore Investment Opportunities With Alreflections",
 		"description": "Learn about Alreflections' developing digital ecosystem and start a conversation about potential investment or strategic participation. Opportunities and terms require individual discussion.",
-		"cta": "Explore Investment Opportunities",
+		"cta": "Explore Now",
 		"url": "https://www.alreflections.net/2026/10/have-you-discovered-what-alreflections.html",
 		"keywords": ["investment", "strategic participation", "digital ecosystem"]
 	}
